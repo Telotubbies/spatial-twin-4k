@@ -1,0 +1,20 @@
+{
+  "v5_difix3d": {
+    "heldout_real_views": 167,
+    "mean_psnr_db": 19.57,
+    "median_psnr_db": 19.47,
+    "navvis_mean_psnr_db": 19.74,
+    "mean_ssim": 0.7886,
+    "mean_sharpness_pct": 12.7,
+    "splats_final": 1764877,
+    "spz_mb": 46.57,
+    "train_sec": 2137.8
+  },
+  "v4_dense1360_same_formula": {
+    "heldout_real_views": 68,
+    "mean_psnr_db": 20.29,
+    "median_psnr_db": 20.12,
+    "mean_ssim": 0.7931,
+    "mean_sharpness_pct": 12.9
+  }
+}

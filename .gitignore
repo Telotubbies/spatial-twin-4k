@@ -1,0 +1,37 @@
+# Python & virtual environments
+.venv/
+.venv_difix/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node & frontend build artifacts
+digital-twin-web/node_modules/
+digital-twin-web/dist/
+digital-twin-web/.vite/
+
+# Heavy raw training datasets, model binaries & scratch outputs
+data/
+outputs/
+tools/
+experiments/unused_cab_panos/
+*.onnx
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.spz
+*.ply
+*.zip
+*.tar
+*.tar.xz
+
+# Runtime SQLite DB, upload storage & test reports
+platform-api/data/
+platform-api/storage/
+reports/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+{
+  "id": "mp3d_suite",
+  "title": "Luxury Modern Suite",
+  "source": "Matterport3D Native 4K Skybox (17DRP5sb8fy \u00b7 100% Real-Photo)",
+  "floors": [
+    {
+      "id": "floor_1",
+      "index": 0,
+      "label": "Floor 1",
+      "camera_y": 1.531,
+      "default_view": {
+        "position": [
+          -8.742,
+          1.523,
+          -1.105
+        ]
+      }
+    }
+  ],
+  "default_view": {
+    "position": [
+      -8.742,
+      1.523,
+      -1.105
+    ]
+  },
+  "minimap": {
+    "x_min": -12.55418,
+    "x_max": 5.669180000000001,
+    "z_min": -6.650180000000001,
+    "z_max": 4.14318,
+    "images": {
+      "floor_1": "/assets/buildings/mp3d_suite/map_floor_1.png"
+    }
+  }
+}

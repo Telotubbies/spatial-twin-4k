@@ -1,0 +1,64 @@
+{
+  "id": "mp3d_residence",
+  "title": "Modern 3-Floor Residence",
+  "source": "Matterport3D Native 4K Skybox (1LXtFkjw3qL \u00b7 100% Real-Photo)",
+  "floors": [
+    {
+      "id": "floor_1",
+      "index": 0,
+      "label": "Floor 1",
+      "camera_y": -1.657,
+      "default_view": {
+        "position": [
+          -1.0,
+          -1.66,
+          9.188
+        ]
+      }
+    },
+    {
+      "id": "floor_2",
+      "index": 1,
+      "label": "Floor 2",
+      "camera_y": 1.354,
+      "default_view": {
+        "position": [
+          3.05,
+          1.352,
+          7.014
+        ]
+      }
+    },
+    {
+      "id": "floor_3",
+      "index": 2,
+      "label": "Floor 3",
+      "camera_y": 4.667,
+      "default_view": {
+        "position": [
+          1.348,
+          4.65,
+          9.291
+        ]
+      }
+    }
+  ],
+  "default_view": {
+    "position": [
+      -1.0,
+      -1.66,
+      9.188
+    ]
+  },
+  "minimap": {
+    "x_min": -7.154,
+    "x_max": 4.957,
+    "z_min": 2.928,
+    "z_max": 16.943,
+    "images": {
+      "floor_1": "/assets/buildings/mp3d_residence/map_floor_1.png",
+      "floor_2": "/assets/buildings/mp3d_residence/map_floor_2.png",
+      "floor_3": "/assets/buildings/mp3d_residence/map_floor_3.png"
+    }
+  }
+}

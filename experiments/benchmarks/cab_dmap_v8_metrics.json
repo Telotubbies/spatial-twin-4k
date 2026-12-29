@@ -1,0 +1,614 @@
+{
+ "images": {
+  "navvis_2022-06-21_09.28.22__00000-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00001-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00002-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00011-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00013-cam0__center.jpg": {
+   "observations": 15633,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00014-cam0__center.jpg": {
+   "observations": 10523,
+   "neighbours": 3,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00117-cam1__center.jpg": {
+   "observations": 19929,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00118-cam2__center.jpg": {
+   "observations": 56222,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00119-cam3__center.jpg": {
+   "observations": 56992,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00121-cam0__center.jpg": {
+   "observations": 60341,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00122-cam1__center.jpg": {
+   "observations": 39112,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00123-cam2__center.jpg": {
+   "observations": 25935,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00124-cam3__center.jpg": {
+   "observations": 34831,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00126-cam0__center.jpg": {
+   "observations": 61265,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00127-cam1__center.jpg": {
+   "observations": 57194,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00128-cam1__center.jpg": {
+   "observations": 57653,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00129-cam2__center.jpg": {
+   "observations": 9837,
+   "neighbours": 3,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00130-cam3__center.jpg": {
+   "observations": 73031,
+   "neighbours": 13,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00132-cam0__center.jpg": {
+   "observations": 37610,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00133-cam1__center.jpg": {
+   "observations": 4509,
+   "neighbours": 2,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00134-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00135-cam3__center.jpg": {
+   "observations": 7724,
+   "neighbours": 3,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00137-cam0__center.jpg": {
+   "observations": 36720,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00138-cam1__center.jpg": {
+   "observations": 32625,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00139-cam2__center.jpg": {
+   "observations": 16011,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00140-cam2__center.jpg": {
+   "observations": 28428,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00141-cam3__center.jpg": {
+   "observations": 45568,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00143-cam0__center.jpg": {
+   "observations": 37936,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00144-cam1__center.jpg": {
+   "observations": 26641,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00145-cam2__center.jpg": {
+   "observations": 80104,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00146-cam3__center.jpg": {
+   "observations": 64077,
+   "neighbours": 12,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00148-cam0__center.jpg": {
+   "observations": 33286,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00149-cam1__center.jpg": {
+   "observations": 18217,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00150-cam2__center.jpg": {
+   "observations": 28455,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00151-cam3__center.jpg": {
+   "observations": 46836,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00152-cam3__center.jpg": {
+   "observations": 52625,
+   "neighbours": 12,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00154-cam0__center.jpg": {
+   "observations": 29023,
+   "neighbours": 8,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00155-cam1__center.jpg": {
+   "observations": 15860,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00156-cam2__center.jpg": {
+   "observations": 5700,
+   "neighbours": 1,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00157-cam3__center.jpg": {
+   "observations": 14709,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00159-cam0__center.jpg": {
+   "observations": 18308,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00160-cam1__center.jpg": {
+   "observations": 70179,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00161-cam2__center.jpg": {
+   "observations": 72702,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00162-cam3__center.jpg": {
+   "observations": 47992,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00164-cam0__center.jpg": {
+   "observations": 29885,
+   "neighbours": 8,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00165-cam0__center.jpg": {
+   "observations": 40726,
+   "neighbours": 13,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00166-cam1__center.jpg": {
+   "observations": 13522,
+   "neighbours": 3,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00167-cam2__center.jpg": {
+   "observations": 23487,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00168-cam3__center.jpg": {
+   "observations": 24600,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00170-cam0__center.jpg": {
+   "observations": 83958,
+   "neighbours": 12,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00171-cam1__center.jpg": {
+   "observations": 29186,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00172-cam2__center.jpg": {
+   "observations": 74303,
+   "neighbours": 8,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00173-cam3__center.jpg": {
+   "observations": 57156,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00175-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00176-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00177-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00178-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00179-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00181-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00182-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00183-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00184-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00186-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00187-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00188-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00189-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00190-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00192-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00193-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00492-cam0__center.jpg": {
+   "observations": 27120,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00493-cam1__center.jpg": {
+   "observations": 43797,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00494-cam2__center.jpg": {
+   "observations": 4714,
+   "neighbours": 1,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00495-cam3__center.jpg": {
+   "observations": 17953,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00497-cam0__center.jpg": {
+   "observations": 63212,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00498-cam1__center.jpg": {
+   "observations": 15939,
+   "neighbours": 3,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00499-cam1__center.jpg": {
+   "observations": 22175,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00500-cam2__center.jpg": {
+   "observations": 20000,
+   "neighbours": 4,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00501-cam3__center.jpg": {
+   "observations": 6961,
+   "neighbours": 1,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00503-cam0__center.jpg": {
+   "observations": 55708,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00504-cam1__center.jpg": {
+   "observations": 17813,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00505-cam2__center.jpg": {
+   "observations": 9439,
+   "neighbours": 4,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00506-cam3__center.jpg": {
+   "observations": 13920,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00508-cam0__center.jpg": {
+   "observations": 70293,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00509-cam1__center.jpg": {
+   "observations": 53668,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00510-cam2__center.jpg": {
+   "observations": 9099,
+   "neighbours": 3,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00511-cam2__center.jpg": {
+   "observations": 51387,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00512-cam3__center.jpg": {
+   "observations": 58841,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00514-cam0__center.jpg": {
+   "observations": 20616,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00515-cam1__center.jpg": {
+   "observations": 45669,
+   "neighbours": 8,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00516-cam2__center.jpg": {
+   "observations": 6603,
+   "neighbours": 2,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00517-cam3__center.jpg": {
+   "observations": 18796,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00519-cam0__center.jpg": {
+   "observations": 19478,
+   "neighbours": 2,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00520-cam1__center.jpg": {
+   "observations": 19602,
+   "neighbours": 4,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00521-cam2__center.jpg": {
+   "observations": 17290,
+   "neighbours": 4,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00522-cam3__center.jpg": {
+   "observations": 49246,
+   "neighbours": 8,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00523-cam3__center.jpg": {
+   "observations": 45079,
+   "neighbours": 11,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00728-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00729-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00730-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00731-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00733-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00734-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00735-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00736-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00738-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00739-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00740-cam1__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00741-cam2__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00742-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00744-cam0__center.jpg": {
+   "observations": 28338,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00745-cam1__center.jpg": {
+   "observations": 19393,
+   "neighbours": 1,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00746-cam2__center.jpg": {
+   "observations": 21360,
+   "neighbours": 5,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00747-cam3__center.jpg": {
+   "observations": 76656,
+   "neighbours": 10,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00749-cam0__center.jpg": {
+   "observations": 21410,
+   "neighbours": 8,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00750-cam1__center.jpg": {
+   "observations": 59506,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00751-cam1__center.jpg": {
+   "observations": 68213,
+   "neighbours": 7,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00752-cam2__center.jpg": {
+   "observations": 27975,
+   "neighbours": 6,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00753-cam3__center.jpg": {
+   "observations": 34445,
+   "neighbours": 9,
+   "registered": true
+  },
+  "navvis_2022-06-21_09.28.22__00755-cam0__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  },
+  "navvis_2022-06-21_09.28.22__00780-cam3__center.jpg": {
+   "observations": 0,
+   "neighbours": 0,
+   "registered": false
+  }
+ },
+ "registered": 84,
+ "total": 120,
+ "camera_splits": [],
+ "fused_points": 1093595,
+ "termination": "max_iterations",
+ "iterations": 80,
+ "initial_cost": 1998047.4691219032,
+ "final_cost": 79992.7031438013,
+ "tau": null,
+ "candidates": []
+}

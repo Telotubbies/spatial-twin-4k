@@ -1,0 +1,1326 @@
+{
+  "building": "Luxury Modern Suite",
+  "scan": "17DRP5sb8fy",
+  "stations": [
+    {
+      "id": 0,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -5.489,
+        1.535,
+        -1.448
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_000.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 13,
+          "dist": 0.936,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 1.155,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 91.0
+    },
+    {
+      "id": 1,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.21,
+        1.585,
+        0.493
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_001.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 32,
+          "dist": 1.298,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 4.315,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 93.6
+    },
+    {
+      "id": 2,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -8.742,
+        1.523,
+        -1.105
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_002.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 30,
+          "dist": 1.084,
+          "stair": false
+        },
+        {
+          "id": 22,
+          "dist": 1.139,
+          "stair": false
+        },
+        {
+          "id": 16,
+          "dist": 1.19,
+          "stair": false
+        },
+        {
+          "id": 11,
+          "dist": 1.262,
+          "stair": false
+        },
+        {
+          "id": 28,
+          "dist": 1.781,
+          "stair": false
+        },
+        {
+          "id": 31,
+          "dist": 2.109,
+          "stair": false
+        },
+        {
+          "id": 26,
+          "dist": 2.23,
+          "stair": false
+        },
+        {
+          "id": 13,
+          "dist": 2.336,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 3.013,
+          "stair": false
+        },
+        {
+          "id": 29,
+          "dist": 3.264,
+          "stair": false
+        },
+        {
+          "id": 34,
+          "dist": 3.389,
+          "stair": false
+        },
+        {
+          "id": 39,
+          "dist": 3.636,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 24.6
+    },
+    {
+      "id": 3,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        2.414,
+        1.575,
+        0.398
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_003.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 15,
+          "dist": 0.974,
+          "stair": false
+        },
+        {
+          "id": 5,
+          "dist": 1.097,
+          "stair": false
+        },
+        {
+          "id": 21,
+          "dist": 1.204,
+          "stair": false
+        },
+        {
+          "id": 18,
+          "dist": 1.475,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 58.8
+    },
+    {
+      "id": 4,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.075,
+        1.531,
+        0.0
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_004.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 33,
+          "dist": 0.844,
+          "stair": false
+        },
+        {
+          "id": 32,
+          "dist": 1.073,
+          "stair": false
+        },
+        {
+          "id": 10,
+          "dist": 1.349,
+          "stair": false
+        },
+        {
+          "id": 24,
+          "dist": 1.367,
+          "stair": false
+        },
+        {
+          "id": 15,
+          "dist": 1.422,
+          "stair": false
+        },
+        {
+          "id": 21,
+          "dist": 1.592,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 2.075,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 2.218,
+          "stair": false
+        },
+        {
+          "id": 37,
+          "dist": 2.695,
+          "stair": false
+        },
+        {
+          "id": 12,
+          "dist": 2.734,
+          "stair": false
+        },
+        {
+          "id": 27,
+          "dist": 4.659,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -146.8
+    },
+    {
+      "id": 5,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        3.507,
+        1.576,
+        0.492
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_005.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 18,
+          "dist": 0.69,
+          "stair": false
+        },
+        {
+          "id": 3,
+          "dist": 1.097,
+          "stair": false
+        },
+        {
+          "id": 21,
+          "dist": 2.148,
+          "stair": false
+        },
+        {
+          "id": 10,
+          "dist": 3.735,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -116.9
+    },
+    {
+      "id": 6,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -1.654,
+        1.531,
+        -1.389
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_006.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 4,
+          "dist": 2.218,
+          "stair": false
+        },
+        {
+          "id": 9,
+          "dist": 2.623,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 2.992,
+          "stair": false
+        },
+        {
+          "id": 27,
+          "dist": 3.763,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -56.3
+    },
+    {
+      "id": 7,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -7.164,
+        1.534,
+        0.091
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_007.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 13,
+          "dist": 1.648,
+          "stair": false
+        },
+        {
+          "id": 12,
+          "dist": 5.09,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 153.2
+    },
+    {
+      "id": 8,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        2.146,
+        1.576,
+        -3.058
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_008.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 14,
+          "dist": 1.266,
+          "stair": false
+        },
+        {
+          "id": 37,
+          "dist": 1.704,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 8.4
+    },
+    {
+      "id": 9,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -3.837,
+        1.549,
+        0.065
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_009.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 23,
+          "dist": 1.659,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 2.623,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 123.7
+    },
+    {
+      "id": 10,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.251,
+        1.581,
+        -1.337
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_010.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 4,
+          "dist": 1.349,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 1.497,
+          "stair": false
+        },
+        {
+          "id": 27,
+          "dist": 3.32,
+          "stair": false
+        },
+        {
+          "id": 5,
+          "dist": 3.735,
+          "stair": false
+        },
+        {
+          "id": 18,
+          "dist": 4.239,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -179.3
+    },
+    {
+      "id": 11,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -8.217,
+        1.528,
+        0.043
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_011.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 1.262,
+          "stair": false
+        },
+        {
+          "id": 22,
+          "dist": 2.106,
+          "stair": false
+        },
+        {
+          "id": 34,
+          "dist": 2.606,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 86.5
+    },
+    {
+      "id": 12,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.289,
+        1.533,
+        -1.373
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_012.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 24,
+          "dist": 1.631,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 2.047,
+          "stair": false
+        },
+        {
+          "id": 32,
+          "dist": 2.252,
+          "stair": false
+        },
+        {
+          "id": 4,
+          "dist": 2.734,
+          "stair": false
+        },
+        {
+          "id": 25,
+          "dist": 3.294,
+          "stair": false
+        },
+        {
+          "id": 7,
+          "dist": 5.09,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 59.9
+    },
+    {
+      "id": 13,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -6.422,
+        1.528,
+        -1.38
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_013.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 0,
+          "dist": 0.936,
+          "stair": false
+        },
+        {
+          "id": 7,
+          "dist": 1.648,
+          "stair": false
+        },
+        {
+          "id": 2,
+          "dist": 2.336,
+          "stair": false
+        },
+        {
+          "id": 30,
+          "dist": 2.584,
+          "stair": false
+        },
+        {
+          "id": 29,
+          "dist": 3.341,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 4.564,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -58.4
+    },
+    {
+      "id": 14,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        2.367,
+        1.526,
+        -4.304
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_014.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 8,
+          "dist": 1.266,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -10.1
+    },
+    {
+      "id": 15,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.441,
+        1.525,
+        0.394
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_015.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 3,
+          "dist": 0.974,
+          "stair": false
+        },
+        {
+          "id": 4,
+          "dist": 1.422,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 1.655,
+          "stair": false
+        },
+        {
+          "id": 37,
+          "dist": 2.007,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 151.6
+    },
+    {
+      "id": 16,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -9.297,
+        1.525,
+        -0.052
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_016.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 1.19,
+          "stair": false
+        },
+        {
+          "id": 22,
+          "dist": 1.339,
+          "stair": false
+        },
+        {
+          "id": 19,
+          "dist": 2.584,
+          "stair": false
+        },
+        {
+          "id": 34,
+          "dist": 3.69,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -29.9
+    },
+    {
+      "id": 17,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -4.334,
+        1.533,
+        -1.468
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_017.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 0,
+          "dist": 1.155,
+          "stair": false
+        },
+        {
+          "id": 12,
+          "dist": 2.047,
+          "stair": false
+        },
+        {
+          "id": 24,
+          "dist": 3.674,
+          "stair": false
+        },
+        {
+          "id": 32,
+          "dist": 3.901,
+          "stair": false
+        },
+        {
+          "id": 33,
+          "dist": 5.044,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 87.3
+    },
+    {
+      "id": 18,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        3.676,
+        1.57,
+        1.161
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_018.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 5,
+          "dist": 0.69,
+          "stair": false
+        },
+        {
+          "id": 3,
+          "dist": 1.475,
+          "stair": false
+        },
+        {
+          "id": 10,
+          "dist": 4.239,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -121.2
+    },
+    {
+      "id": 19,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -10.561,
+        1.046,
+        2.15
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_019.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 16,
+          "dist": 2.584,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 150.1
+    },
+    {
+      "id": 20,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -4.358,
+        1.544,
+        -0.108
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_020.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 6,
+          "dist": 2.992,
+          "stair": false
+        },
+        {
+          "id": 38,
+          "dist": 4.363,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 115.3
+    },
+    {
+      "id": 21,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.593,
+        1.525,
+        -0.481
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_021.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 37,
+          "dist": 1.199,
+          "stair": false
+        },
+        {
+          "id": 3,
+          "dist": 1.204,
+          "stair": false
+        },
+        {
+          "id": 4,
+          "dist": 1.592,
+          "stair": false
+        },
+        {
+          "id": 5,
+          "dist": 2.148,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 63.1
+    },
+    {
+      "id": 22,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -9.87,
+        1.523,
+        -1.262
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_022.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 1.139,
+          "stair": false
+        },
+        {
+          "id": 16,
+          "dist": 1.339,
+          "stair": false
+        },
+        {
+          "id": 30,
+          "dist": 1.754,
+          "stair": false
+        },
+        {
+          "id": 11,
+          "dist": 2.106,
+          "stair": false
+        },
+        {
+          "id": 29,
+          "dist": 4.009,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 51.7
+    },
+    {
+      "id": 23,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -3.13,
+        1.531,
+        -1.436
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_023.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 9,
+          "dist": 1.659,
+          "stair": false
+        },
+        {
+          "id": 34,
+          "dist": 2.978,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -56.6
+    },
+    {
+      "id": 24,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.674,
+        1.52,
+        -1.144
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_024.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 4,
+          "dist": 1.367,
+          "stair": false
+        },
+        {
+          "id": 12,
+          "dist": 1.631,
+          "stair": false
+        },
+        {
+          "id": 33,
+          "dist": 2.15,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 2.42,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 3.674,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 92.1
+    },
+    {
+      "id": 25,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.403,
+        1.574,
+        -3.27
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_025.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 12,
+          "dist": 3.294,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -54.8
+    },
+    {
+      "id": 26,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -10.429,
+        1.514,
+        -2.564
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_026.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 39,
+          "dist": 1.881,
+          "stair": false
+        },
+        {
+          "id": 2,
+          "dist": 2.23,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 49.1
+    },
+    {
+      "id": 27,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.21,
+        1.582,
+        -4.657
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_027.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 38,
+          "dist": 2.217,
+          "stair": false
+        },
+        {
+          "id": 10,
+          "dist": 3.32,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 3.763,
+          "stair": false
+        },
+        {
+          "id": 4,
+          "dist": 4.659,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -61.4
+    },
+    {
+      "id": 28,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -6.986,
+        1.525,
+        -1.401
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_028.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 1.781,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 4.071,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -80.4
+    },
+    {
+      "id": 29,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -7.326,
+        1.57,
+        1.836
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_029.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 3.264,
+          "stair": false
+        },
+        {
+          "id": 13,
+          "dist": 3.341,
+          "stair": false
+        },
+        {
+          "id": 22,
+          "dist": 4.009,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -154.3
+    },
+    {
+      "id": 30,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -8.624,
+        1.524,
+        -0.027
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_030.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 1.084,
+          "stair": false
+        },
+        {
+          "id": 22,
+          "dist": 1.754,
+          "stair": false
+        },
+        {
+          "id": 13,
+          "dist": 2.584,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 4.01,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 121.6
+    },
+    {
+      "id": 31,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -7.246,
+        1.568,
+        -2.591
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_031.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 2.109,
+          "stair": false
+        },
+        {
+          "id": 34,
+          "dist": 3.236,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -45.2
+    },
+    {
+      "id": 32,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.916,
+        1.532,
+        0.412
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_032.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 4,
+          "dist": 1.073,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 1.298,
+          "stair": false
+        },
+        {
+          "id": 12,
+          "dist": 2.252,
+          "stair": false
+        },
+        {
+          "id": 37,
+          "dist": 3.76,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 3.901,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -142.4
+    },
+    {
+      "id": 33,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.151,
+        1.53,
+        0.841
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_033.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 4,
+          "dist": 0.844,
+          "stair": false
+        },
+        {
+          "id": 24,
+          "dist": 2.15,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 2.615,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 5.044,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 142.5
+    },
+    {
+      "id": 34,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -5.616,
+        1.54,
+        0.204
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_034.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 11,
+          "dist": 2.606,
+          "stair": false
+        },
+        {
+          "id": 23,
+          "dist": 2.978,
+          "stair": false
+        },
+        {
+          "id": 31,
+          "dist": 3.236,
+          "stair": false
+        },
+        {
+          "id": 2,
+          "dist": 3.389,
+          "stair": false
+        },
+        {
+          "id": 16,
+          "dist": 3.69,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -93.5
+    },
+    {
+      "id": 35,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -10.396,
+        1.514,
+        -3.624
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_035.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 2,
+          "dist": 3.013,
+          "stair": false
+        },
+        {
+          "id": 30,
+          "dist": 4.01,
+          "stair": false
+        },
+        {
+          "id": 28,
+          "dist": 4.071,
+          "stair": false
+        },
+        {
+          "id": 13,
+          "dist": 4.564,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 33.3
+    },
+    {
+      "id": 36,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.744,
+        1.531,
+        -1.233
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_036.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 10,
+          "dist": 1.497,
+          "stair": false
+        },
+        {
+          "id": 15,
+          "dist": 1.655,
+          "stair": false
+        },
+        {
+          "id": 4,
+          "dist": 2.075,
+          "stair": false
+        },
+        {
+          "id": 24,
+          "dist": 2.42,
+          "stair": false
+        },
+        {
+          "id": 33,
+          "dist": 2.615,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 4.315,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -87.9
+    },
+    {
+      "id": 37,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        2.394,
+        1.579,
+        -1.372
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_037.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 21,
+          "dist": 1.199,
+          "stair": false
+        },
+        {
+          "id": 8,
+          "dist": 1.704,
+          "stair": false
+        },
+        {
+          "id": 15,
+          "dist": 2.007,
+          "stair": false
+        },
+        {
+          "id": 4,
+          "dist": 2.695,
+          "stair": false
+        },
+        {
+          "id": 32,
+          "dist": 3.76,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -59.4
+    },
+    {
+      "id": 38,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -1.735,
+        1.534,
+        -3.595
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_038.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 27,
+          "dist": 2.217,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 4.363,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 118.6
+    },
+    {
+      "id": 39,
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -10.208,
+        1.52,
+        -4.432
+      ],
+      "pano_url": "/assets/buildings/mp3d_suite/streetview/pano_039.jpg?v=mp3d3",
+      "neighbors": [
+        {
+          "id": 26,
+          "dist": 1.881,
+          "stair": false
+        },
+        {
+          "id": 2,
+          "dist": 3.636,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -6.7
+    }
+  ]
+}

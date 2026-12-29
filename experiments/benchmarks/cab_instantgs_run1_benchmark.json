@@ -1,0 +1,23 @@
+{
+  "instantgs_default": {
+    "train_time_sec": 1.3292160290000083,
+    "gaussian_number": 65838,
+    "peak_memory_bytes": 7061986816,
+    "structure_tensor_time_sec": 0.040988081,
+    "test_fps": 4476.469340028746,
+    "SSIM": 0.7545227408409119,
+    "PSNR": 15.656547546386719,
+    "LPIPS": 0.42002958059310913
+  },
+  "instantgs_quality": {
+    "train_time_sec": 5.7926954780000415,
+    "gaussian_number": 286701,
+    "peak_memory_bytes": 8763215872,
+    "structure_tensor_time_sec": 0.131687317,
+    "train_fps": 2143.2807403402476,
+    "test_fps": 2173.537816306228,
+    "SSIM": 0.7300258278846741,
+    "PSNR": 14.947121620178223,
+    "LPIPS": 0.42250555753707886
+  }
+}

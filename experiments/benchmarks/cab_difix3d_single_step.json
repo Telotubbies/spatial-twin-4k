@@ -1,0 +1,67 @@
+{
+  "device": "cpu",
+  "mean_psnr_3dgs": 19.19,
+  "mean_psnr_difix": 19.53,
+  "mean_ssim_3dgs": 0.771,
+  "mean_ssim_difix": 0.7232,
+  "mean_sharp_3dgs": 91.7,
+  "mean_sharp_difix": 261.1,
+  "views": [
+    {
+      "view": "149521077851.png",
+      "size": [
+        576,
+        768
+      ],
+      "ref_view": "ios_2022-07-03_14.12.33/149520278210.jpg",
+      "ref_dist_m": 0.183,
+      "infer_sec": 34.78,
+      "psnr_3dgs": 17.16,
+      "psnr_difix": 18.64,
+      "psnr_delta": 1.47,
+      "ssim_3dgs": 0.7452,
+      "ssim_difix": 0.7003,
+      "sharpness_pct_3dgs": 41.2,
+      "sharpness_pct_difix": 228.5
+    },
+    {
+      "view": "149111783823.png",
+      "size": [
+        576,
+        768
+      ],
+      "ref_view": "navvis_2022-06-25_11.14.36/00000-cam3__center.jpg",
+      "ref_dist_m": 0.666,
+      "infer_sec": 36.08,
+      "psnr_3dgs": 19.25,
+      "psnr_difix": 18.75,
+      "psnr_delta": -0.49,
+      "ssim_3dgs": 0.7427,
+      "ssim_difix": 0.72,
+      "sharpness_pct_3dgs": 151.1,
+      "sharpness_pct_difix": 428.9
+    },
+    {
+      "view": "149467451932.png",
+      "size": [
+        576,
+        768
+      ],
+      "ref_view": "ios_2022-07-03_14.07.18/149172606545.jpg",
+      "ref_dist_m": 0.41,
+      "infer_sec": 35.29,
+      "psnr_3dgs": 21.17,
+      "psnr_difix": 21.19,
+      "psnr_delta": 0.02,
+      "ssim_3dgs": 0.8252,
+      "ssim_difix": 0.7494,
+      "sharpness_pct_3dgs": 82.8,
+      "sharpness_pct_difix": 126.0
+    }
+  ],
+  "panels": [
+    "C:\\Users\\Gigabyte\\.gemini\\antigravity\\brain\\43c540a5-aa76-44d0-b77b-3e77188c7c4e\\difix3d_cab_cmp_1.png",
+    "C:\\Users\\Gigabyte\\.gemini\\antigravity\\brain\\43c540a5-aa76-44d0-b77b-3e77188c7c4e\\difix3d_cab_cmp_2.png",
+    "C:\\Users\\Gigabyte\\.gemini\\antigravity\\brain\\43c540a5-aa76-44d0-b77b-3e77188c7c4e\\difix3d_cab_cmp_3.png"
+  ]
+}

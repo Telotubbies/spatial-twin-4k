@@ -1,0 +1,52 @@
+{
+  "tag": "v4_dense1360",
+  "train_sec": 1525.8,
+  "spz_mb": 30.23,
+  "eval_vs_equalized_gt": {
+    "n_views": 68,
+    "psnr_mean": 20.34,
+    "psnr_med": 20.16,
+    "psnr_min": 12.8,
+    "psnr_max": 30.73,
+    "ssim_mean": 0.7854,
+    "sharpness_pct": 19.4
+  },
+  "eval_vs_raw_gt": {
+    "n_views": 31,
+    "psnr_mean": 20.21,
+    "psnr_med": 19.74,
+    "psnr_min": 13.62,
+    "psnr_max": 30.74,
+    "ssim_mean": 0.7796,
+    "sharpness_pct": 19.6
+  },
+  "geometry_before_prune": {
+    "count": 1760591,
+    "op_med": 0.082,
+    "smax_p95_cm": 25.4,
+    "needle_1d_pct": 31.6,
+    "giant_blob_pct": 5.14,
+    "fog_pct": 31.3
+  },
+  "geometry_after_prune": {
+    "count": 1127655,
+    "op_med": 0.117,
+    "smax_p95_cm": 15.1,
+    "needle_1d_pct": 26.8,
+    "giant_blob_pct": 0.23,
+    "fog_pct": 5.0
+  },
+  "delta_vs_v2_baseline": {
+    "psnr_eq_db": 2.81,
+    "psnr_raw_db": 2.68,
+    "ssim_eq": 0.0452,
+    "sharpness_pct": 2.5,
+    "needle_1d_pct": -11.8,
+    "fog_pct": -52.8
+  },
+  "screenshots": [
+    "C:\\Users\\Gigabyte\\.gemini\\antigravity\\brain\\43c540a5-aa76-44d0-b77b-3e77188c7c4e\\qa_v4_dense1360_01_turn.png",
+    "C:\\Users\\Gigabyte\\.gemini\\antigravity\\brain\\43c540a5-aa76-44d0-b77b-3e77188c7c4e\\qa_v4_dense1360_02_corridor.png",
+    "C:\\Users\\Gigabyte\\.gemini\\antigravity\\brain\\43c540a5-aa76-44d0-b77b-3e77188c7c4e\\qa_v4_dense1360_03_atrium_1f.png"
+  ]
+}

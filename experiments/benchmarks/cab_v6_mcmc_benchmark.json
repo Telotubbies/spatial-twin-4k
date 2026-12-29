@@ -1,0 +1,14 @@
+{
+  "prior_instantgs_run1": {
+    "gaussian_number": 286701,
+    "PSNR": 14.95,
+    "SSIM": 0.73
+  },
+  "hero_gsplat_mcmc": {
+    "train_time_sec": 606.1,
+    "gaussian_number": 1000000,
+    "test_fps": 151.9,
+    "PSNR": 17.01,
+    "SSIM": 0.7409
+  }
+}

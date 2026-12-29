@@ -1,0 +1,9 @@
+{
+  "train_sec": 1050.5,
+  "n_eval": 33,
+  "psnr_mean": 29.66,
+  "psnr_med": 30.38,
+  "ssim_mean": 0.9031,
+  "splat_count": 1955302,
+  "spz_mb": 48.77
+}

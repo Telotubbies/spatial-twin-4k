@@ -1,0 +1,1582 @@
+{
+  "framework": "Enterprise SplatHLoc VPS v2 (MegaLoc (LaMAR SOTA) + DISK + LightGlue + 1.2M MCMC Z-Buffer + Per-Floor EPnP-LM)",
+  "median_translation_err_cm": 75.97,
+  "median_rotation_err_deg": 2.88,
+  "recall_10cm_1deg_pct": 32.9,
+  "recall_25cm_2deg_pct": 39.7,
+  "recall_50cm_5deg_pct": 41.1,
+  "floor_classification_acc_pct": 63.0,
+  "avg_latency_ms": 879.1,
+  "queries": [
+    {
+      "query_idx": 0,
+      "image_name": "navvis_2022-06-21_09.28.22__00000-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 1.84,
+      "r_err_deg": 0.37,
+      "inliers": 932,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1600.0,
+      "gt_pos": [
+        -8.555,
+        9.358,
+        3.903
+      ],
+      "est_pos": [
+        -8.571,
+        9.366,
+        3.906
+      ]
+    },
+    {
+      "query_idx": 1,
+      "image_name": "navvis_2022-06-21_09.28.22__00002-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 231.64,
+      "r_err_deg": 4.92,
+      "inliers": 164,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1336.3,
+      "gt_pos": [
+        -10.702,
+        9.355,
+        3.35
+      ],
+      "est_pos": [
+        -8.465,
+        9.334,
+        3.954
+      ]
+    },
+    {
+      "query_idx": 2,
+      "image_name": "navvis_2022-06-21_09.28.22__00012-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 44.98,
+      "r_err_deg": 10.57,
+      "inliers": 81,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 952.2,
+      "gt_pos": [
+        -9.552,
+        9.378,
+        9.634
+      ],
+      "est_pos": [
+        -9.916,
+        9.428,
+        9.375
+      ]
+    },
+    {
+      "query_idx": 3,
+      "image_name": "navvis_2022-06-21_09.28.22__00014-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 62.06,
+      "r_err_deg": 21.93,
+      "inliers": 14,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 851.7,
+      "gt_pos": [
+        -9.845,
+        9.396,
+        10.87
+      ],
+      "est_pos": [
+        -9.905,
+        9.521,
+        10.265
+      ]
+    },
+    {
+      "query_idx": 4,
+      "image_name": "navvis_2022-06-21_09.28.22__00118-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 5.09,
+      "r_err_deg": 0.3,
+      "inliers": 716,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1296.1,
+      "gt_pos": [
+        -8.264,
+        9.36,
+        3.199
+      ],
+      "est_pos": [
+        -8.215,
+        9.35,
+        3.189
+      ]
+    },
+    {
+      "query_idx": 5,
+      "image_name": "navvis_2022-06-21_09.28.22__00120-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 73.2,
+      "r_err_deg": 9.13,
+      "inliers": 894,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1102.5,
+      "gt_pos": [
+        -7.485,
+        9.354,
+        2.125
+      ],
+      "est_pos": [
+        -7.072,
+        9.179,
+        1.546
+      ]
+    },
+    {
+      "query_idx": 6,
+      "image_name": "navvis_2022-06-21_09.28.22__00122-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 412.64,
+      "r_err_deg": 8.31,
+      "inliers": 25,
+      "gt_floor": 3,
+      "est_floor": 2,
+      "floor_correct": false,
+      "latency_ms": 1287.4,
+      "gt_pos": [
+        -8.999,
+        9.347,
+        1.041
+      ],
+      "est_pos": [
+        -9.87,
+        5.32,
+        0.807
+      ]
+    },
+    {
+      "query_idx": 7,
+      "image_name": "navvis_2022-06-21_09.28.22__00124-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 766.88,
+      "r_err_deg": 4.05,
+      "inliers": 85,
+      "gt_floor": 3,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 1417.7,
+      "gt_pos": [
+        -10.172,
+        9.35,
+        -1.118
+      ],
+      "est_pos": [
+        -10.019,
+        1.684,
+        -1.263
+      ]
+    },
+    {
+      "query_idx": 8,
+      "image_name": "navvis_2022-06-21_09.28.22__00126-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.92,
+      "r_err_deg": 1.01,
+      "inliers": 1494,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 972.7,
+      "gt_pos": [
+        -8.127,
+        9.338,
+        -2.952
+      ],
+      "est_pos": [
+        -8.11,
+        9.36,
+        -2.961
+      ]
+    },
+    {
+      "query_idx": 9,
+      "image_name": "navvis_2022-06-21_09.28.22__00128-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 757.76,
+      "r_err_deg": 0.4,
+      "inliers": 767,
+      "gt_floor": 3,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 1294.1,
+      "gt_pos": [
+        -7.322,
+        9.334,
+        -5.258
+      ],
+      "est_pos": [
+        -7.252,
+        1.759,
+        -5.455
+      ]
+    },
+    {
+      "query_idx": 10,
+      "image_name": "navvis_2022-06-21_09.28.22__00130-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 1.13,
+      "r_err_deg": 0.36,
+      "inliers": 1301,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1252.1,
+      "gt_pos": [
+        -6.393,
+        9.335,
+        -7.928
+      ],
+      "est_pos": [
+        -6.402,
+        9.337,
+        -7.934
+      ]
+    },
+    {
+      "query_idx": 11,
+      "image_name": "navvis_2022-06-21_09.28.22__00132-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.05,
+      "r_err_deg": 0.11,
+      "inliers": 2464,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1361.3,
+      "gt_pos": [
+        -6.836,
+        9.345,
+        -9.536
+      ],
+      "est_pos": [
+        -6.821,
+        9.341,
+        -9.523
+      ]
+    },
+    {
+      "query_idx": 12,
+      "image_name": "navvis_2022-06-21_09.28.22__00134-cam0__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 3,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 704.5,
+      "gt_pos": [
+        -8.901,
+        9.341,
+        -10.319
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 13,
+      "image_name": "navvis_2022-06-21_09.28.22__00136-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2030.51,
+      "r_err_deg": 156.91,
+      "inliers": 8,
+      "gt_floor": 3,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 732.1,
+      "gt_pos": [
+        -10.49,
+        9.323,
+        -10.854
+      ],
+      "est_pos": [
+        -2.687,
+        1.625,
+        6.239
+      ]
+    },
+    {
+      "query_idx": 14,
+      "image_name": "navvis_2022-06-21_09.28.22__00138-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 6.71,
+      "r_err_deg": 0.88,
+      "inliers": 1055,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1357.5,
+      "gt_pos": [
+        -7.988,
+        9.337,
+        -8.421
+      ],
+      "est_pos": [
+        -7.974,
+        9.371,
+        -8.477
+      ]
+    },
+    {
+      "query_idx": 15,
+      "image_name": "navvis_2022-06-21_09.28.22__00140-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 5.74,
+      "r_err_deg": 0.61,
+      "inliers": 1085,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1109.6,
+      "gt_pos": [
+        -8.681,
+        9.339,
+        -6.003
+      ],
+      "est_pos": [
+        -8.7,
+        9.34,
+        -5.949
+      ]
+    },
+    {
+      "query_idx": 16,
+      "image_name": "navvis_2022-06-21_09.28.22__00142-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.0,
+      "r_err_deg": 0.3,
+      "inliers": 1120,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 1060.7,
+      "gt_pos": [
+        -9.182,
+        9.346,
+        -3.509
+      ],
+      "est_pos": [
+        -9.185,
+        9.356,
+        -3.526
+      ]
+    },
+    {
+      "query_idx": 17,
+      "image_name": "navvis_2022-06-21_09.28.22__00144-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.54,
+      "r_err_deg": 0.1,
+      "inliers": 1168,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 911.5,
+      "gt_pos": [
+        -8.38,
+        9.344,
+        -0.928
+      ],
+      "est_pos": [
+        -8.367,
+        9.334,
+        -0.948
+      ]
+    },
+    {
+      "query_idx": 18,
+      "image_name": "navvis_2022-06-21_09.28.22__00146-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 3.2,
+      "r_err_deg": 0.26,
+      "inliers": 1794,
+      "gt_floor": 3,
+      "est_floor": 3,
+      "floor_correct": true,
+      "latency_ms": 910.2,
+      "gt_pos": [
+        -6.655,
+        9.35,
+        0.395
+      ],
+      "est_pos": [
+        -6.628,
+        9.363,
+        0.405
+      ]
+    },
+    {
+      "query_idx": 19,
+      "image_name": "navvis_2022-06-21_09.28.22__00148-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 754.37,
+      "r_err_deg": 0.59,
+      "inliers": 529,
+      "gt_floor": 3,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 990.0,
+      "gt_pos": [
+        -6.453,
+        9.002,
+        -1.562
+      ],
+      "est_pos": [
+        -6.407,
+        1.461,
+        -1.741
+      ]
+    },
+    {
+      "query_idx": 20,
+      "image_name": "navvis_2022-06-21_09.28.22__00150-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 757.82,
+      "r_err_deg": 0.74,
+      "inliers": 515,
+      "gt_floor": 3,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 1033.7,
+      "gt_pos": [
+        -5.809,
+        8.157,
+        -2.865
+      ],
+      "est_pos": [
+        -5.719,
+        0.584,
+        -3.115
+      ]
+    },
+    {
+      "query_idx": 21,
+      "image_name": "navvis_2022-06-21_09.28.22__00152-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 394.46,
+      "r_err_deg": 2.3,
+      "inliers": 392,
+      "gt_floor": 2,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 1471.5,
+      "gt_pos": [
+        -5.367,
+        7.173,
+        -4.624
+      ],
+      "est_pos": [
+        -5.428,
+        3.238,
+        -4.895
+      ]
+    },
+    {
+      "query_idx": 22,
+      "image_name": "navvis_2022-06-21_09.28.22__00154-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.92,
+      "r_err_deg": 1.33,
+      "inliers": 270,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 1118.7,
+      "gt_pos": [
+        -4.86,
+        6.368,
+        -5.978
+      ],
+      "est_pos": [
+        -4.877,
+        6.368,
+        -6.002
+      ]
+    },
+    {
+      "query_idx": 23,
+      "image_name": "navvis_2022-06-21_09.28.22__00156-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.63,
+      "r_err_deg": 0.24,
+      "inliers": 1230,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 927.2,
+      "gt_pos": [
+        -4.805,
+        5.455,
+        -8.047
+      ],
+      "est_pos": [
+        -4.814,
+        5.477,
+        -8.058
+      ]
+    },
+    {
+      "query_idx": 24,
+      "image_name": "navvis_2022-06-21_09.28.22__00158-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 373.46,
+      "r_err_deg": 2.54,
+      "inliers": 1199,
+      "gt_floor": 2,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 1151.2,
+      "gt_pos": [
+        -6.455,
+        5.449,
+        -8.918
+      ],
+      "est_pos": [
+        -6.31,
+        1.717,
+        -8.879
+      ]
+    },
+    {
+      "query_idx": 25,
+      "image_name": "navvis_2022-06-21_09.28.22__00160-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 368.4,
+      "r_err_deg": 2.88,
+      "inliers": 652,
+      "gt_floor": 2,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 940.2,
+      "gt_pos": [
+        -7.623,
+        5.443,
+        -8.02
+      ],
+      "est_pos": [
+        -7.511,
+        1.762,
+        -8.091
+      ]
+    },
+    {
+      "query_idx": 26,
+      "image_name": "navvis_2022-06-21_09.28.22__00162-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 370.84,
+      "r_err_deg": 2.06,
+      "inliers": 815,
+      "gt_floor": 2,
+      "est_floor": 1,
+      "floor_correct": false,
+      "latency_ms": 1150.7,
+      "gt_pos": [
+        -7.947,
+        5.445,
+        -5.42
+      ],
+      "est_pos": [
+        -7.938,
+        1.737,
+        -5.456
+      ]
+    },
+    {
+      "query_idx": 27,
+      "image_name": "navvis_2022-06-21_09.28.22__00164-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 379.69,
+      "r_err_deg": 0.82,
+      "inliers": 502,
+      "gt_floor": 2,
+      "est_floor": 3,
+      "floor_correct": false,
+      "latency_ms": 1054.7,
+      "gt_pos": [
+        -8.435,
+        5.437,
+        -2.67
+      ],
+      "est_pos": [
+        -8.309,
+        9.232,
+        -2.701
+      ]
+    },
+    {
+      "query_idx": 28,
+      "image_name": "navvis_2022-06-21_09.28.22__00166-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 3.19,
+      "r_err_deg": 0.52,
+      "inliers": 232,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 1046.9,
+      "gt_pos": [
+        -9.801,
+        5.449,
+        -0.744
+      ],
+      "est_pos": [
+        -9.788,
+        5.425,
+        -0.76
+      ]
+    },
+    {
+      "query_idx": 29,
+      "image_name": "navvis_2022-06-21_09.28.22__00168-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.35,
+      "r_err_deg": 0.16,
+      "inliers": 2426,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 855.8,
+      "gt_pos": [
+        -8.975,
+        5.451,
+        0.585
+      ],
+      "est_pos": [
+        -8.995,
+        5.454,
+        0.574
+      ]
+    },
+    {
+      "query_idx": 30,
+      "image_name": "navvis_2022-06-21_09.28.22__00170-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 3.14,
+      "r_err_deg": 0.25,
+      "inliers": 2371,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 693.2,
+      "gt_pos": [
+        -7.204,
+        5.452,
+        0.482
+      ],
+      "est_pos": [
+        -7.232,
+        5.466,
+        0.476
+      ]
+    },
+    {
+      "query_idx": 31,
+      "image_name": "navvis_2022-06-21_09.28.22__00172-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 1.3,
+      "r_err_deg": 0.18,
+      "inliers": 956,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 1204.7,
+      "gt_pos": [
+        -8.201,
+        5.454,
+        -0.22
+      ],
+      "est_pos": [
+        -8.19,
+        5.453,
+        -0.227
+      ]
+    },
+    {
+      "query_idx": 32,
+      "image_name": "navvis_2022-06-21_09.28.22__00174-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 5.72,
+      "r_err_deg": 0.2,
+      "inliers": 531,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 721.0,
+      "gt_pos": [
+        -6.477,
+        5.456,
+        1.078
+      ],
+      "est_pos": [
+        -6.435,
+        5.452,
+        1.039
+      ]
+    },
+    {
+      "query_idx": 33,
+      "image_name": "navvis_2022-06-21_09.28.22__00176-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 7.39,
+      "r_err_deg": 0.63,
+      "inliers": 169,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 1073.2,
+      "gt_pos": [
+        -4.877,
+        5.462,
+        1.755
+      ],
+      "est_pos": [
+        -4.907,
+        5.417,
+        1.805
+      ]
+    },
+    {
+      "query_idx": 34,
+      "image_name": "navvis_2022-06-21_09.28.22__00178-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 2.99,
+      "r_err_deg": 0.72,
+      "inliers": 162,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 592.5,
+      "gt_pos": [
+        -2.882,
+        5.459,
+        2.462
+      ],
+      "est_pos": [
+        -2.879,
+        5.488,
+        2.469
+      ]
+    },
+    {
+      "query_idx": 35,
+      "image_name": "navvis_2022-06-21_09.28.22__00180-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 67.52,
+      "r_err_deg": 3.59,
+      "inliers": 189,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 985.3,
+      "gt_pos": [
+        -1.076,
+        5.462,
+        3.122
+      ],
+      "est_pos": [
+        -1.701,
+        5.46,
+        2.869
+      ]
+    },
+    {
+      "query_idx": 36,
+      "image_name": "navvis_2022-06-21_09.28.22__00182-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 119.59,
+      "r_err_deg": 7.07,
+      "inliers": 161,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 680.6,
+      "gt_pos": [
+        1.074,
+        5.465,
+        4.168
+      ],
+      "est_pos": [
+        2.132,
+        5.47,
+        4.726
+      ]
+    },
+    {
+      "query_idx": 37,
+      "image_name": "navvis_2022-06-21_09.28.22__00184-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 117.04,
+      "r_err_deg": 7.6,
+      "inliers": 177,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 594.1,
+      "gt_pos": [
+        3.186,
+        5.466,
+        5.274
+      ],
+      "est_pos": [
+        2.165,
+        5.462,
+        4.703
+      ]
+    },
+    {
+      "query_idx": 38,
+      "image_name": "navvis_2022-06-21_09.28.22__00186-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 16.85,
+      "r_err_deg": 1.13,
+      "inliers": 181,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 633.6,
+      "gt_pos": [
+        5.211,
+        5.471,
+        6.335
+      ],
+      "est_pos": [
+        5.097,
+        5.541,
+        6.233
+      ]
+    },
+    {
+      "query_idx": 39,
+      "image_name": "navvis_2022-06-21_09.28.22__00188-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 89.47,
+      "r_err_deg": 5.91,
+      "inliers": 184,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 698.7,
+      "gt_pos": [
+        7.287,
+        5.484,
+        7.587
+      ],
+      "est_pos": [
+        8.138,
+        5.42,
+        7.857
+      ]
+    },
+    {
+      "query_idx": 40,
+      "image_name": "navvis_2022-06-21_09.28.22__00190-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 89.79,
+      "r_err_deg": 6.36,
+      "inliers": 130,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 744.9,
+      "gt_pos": [
+        9.016,
+        5.493,
+        8.708
+      ],
+      "est_pos": [
+        9.778,
+        5.504,
+        9.185
+      ]
+    },
+    {
+      "query_idx": 41,
+      "image_name": "navvis_2022-06-21_09.28.22__00192-cam0__center.jpg",
+      "success": true,
+      "t_err_cm": 93.76,
+      "r_err_deg": 6.36,
+      "inliers": 139,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 512.7,
+      "gt_pos": [
+        10.46,
+        5.502,
+        9.934
+      ],
+      "est_pos": [
+        9.641,
+        5.486,
+        9.477
+      ]
+    },
+    {
+      "query_idx": 42,
+      "image_name": "navvis_2022-06-21_09.28.22__00491-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 351.17,
+      "r_err_deg": 16.57,
+      "inliers": 15,
+      "gt_floor": 3,
+      "est_floor": 2,
+      "floor_correct": false,
+      "latency_ms": 876.0,
+      "gt_pos": [
+        -4.986,
+        10.768,
+        -4.852
+      ],
+      "est_pos": [
+        -5.59,
+        7.31,
+        -4.747
+      ]
+    },
+    {
+      "query_idx": 43,
+      "image_name": "navvis_2022-06-21_09.28.22__00493-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 679.44,
+      "r_err_deg": 21.08,
+      "inliers": 27,
+      "gt_floor": 3,
+      "est_floor": 2,
+      "floor_correct": false,
+      "latency_ms": 580.5,
+      "gt_pos": [
+        -4.795,
+        9.796,
+        -6.638
+      ],
+      "est_pos": [
+        -5.713,
+        4.535,
+        -2.438
+      ]
+    },
+    {
+      "query_idx": 44,
+      "image_name": "navvis_2022-06-21_09.28.22__00495-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 3,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 770.3,
+      "gt_pos": [
+        -4.517,
+        9.343,
+        -8.533
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 45,
+      "image_name": "navvis_2022-06-21_09.28.22__00497-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 2,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 537.5,
+      "gt_pos": [
+        -4.199,
+        5.735,
+        -7.15
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 46,
+      "image_name": "navvis_2022-06-21_09.28.22__00499-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 6.6,
+      "r_err_deg": 1.1,
+      "inliers": 856,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 720.2,
+      "gt_pos": [
+        -6.927,
+        5.452,
+        -0.572
+      ],
+      "est_pos": [
+        -6.871,
+        5.486,
+        -0.578
+      ]
+    },
+    {
+      "query_idx": 47,
+      "image_name": "navvis_2022-06-21_09.28.22__00501-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 2,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 360.5,
+      "gt_pos": [
+        -6.238,
+        5.09,
+        -1.753
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 48,
+      "image_name": "navvis_2022-06-21_09.28.22__00503-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 425.04,
+      "r_err_deg": 15.09,
+      "inliers": 14,
+      "gt_floor": 2,
+      "est_floor": 2,
+      "floor_correct": true,
+      "latency_ms": 717.6,
+      "gt_pos": [
+        -5.531,
+        4.069,
+        -3.388
+      ],
+      "est_pos": [
+        -5.971,
+        6.292,
+        -6.984
+      ]
+    },
+    {
+      "query_idx": 49,
+      "image_name": "navvis_2022-06-21_09.28.22__00505-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 105.49,
+      "r_err_deg": 3.51,
+      "inliers": 65,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 594.7,
+      "gt_pos": [
+        -5.072,
+        3.225,
+        -4.785
+      ],
+      "est_pos": [
+        -4.786,
+        2.713,
+        -5.663
+      ]
+    },
+    {
+      "query_idx": 50,
+      "image_name": "navvis_2022-06-21_09.28.22__00507-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 485.03,
+      "r_err_deg": 16.2,
+      "inliers": 38,
+      "gt_floor": 1,
+      "est_floor": 2,
+      "floor_correct": false,
+      "latency_ms": 550.5,
+      "gt_pos": [
+        -4.735,
+        2.229,
+        -6.61
+      ],
+      "est_pos": [
+        -6.371,
+        4.594,
+        -2.704
+      ]
+    },
+    {
+      "query_idx": 51,
+      "image_name": "navvis_2022-06-21_09.28.22__00509-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 1,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 390.0,
+      "gt_pos": [
+        -4.633,
+        1.773,
+        -9.152
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 52,
+      "image_name": "navvis_2022-06-21_09.28.22__00511-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 1.85,
+      "r_err_deg": 0.89,
+      "inliers": 527,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 927.6,
+      "gt_pos": [
+        -7.089,
+        1.758,
+        -9.497
+      ],
+      "est_pos": [
+        -7.083,
+        1.746,
+        -9.484
+      ]
+    },
+    {
+      "query_idx": 53,
+      "image_name": "navvis_2022-06-21_09.28.22__00513-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 748.88,
+      "r_err_deg": 9.37,
+      "inliers": 24,
+      "gt_floor": 1,
+      "est_floor": 3,
+      "floor_correct": false,
+      "latency_ms": 804.6,
+      "gt_pos": [
+        -8.588,
+        1.753,
+        -7.508
+      ],
+      "est_pos": [
+        -8.541,
+        9.241,
+        -7.573
+      ]
+    },
+    {
+      "query_idx": 54,
+      "image_name": "navvis_2022-06-21_09.28.22__00515-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 759.81,
+      "r_err_deg": 19.89,
+      "inliers": 22,
+      "gt_floor": 1,
+      "est_floor": 3,
+      "floor_correct": false,
+      "latency_ms": 539.2,
+      "gt_pos": [
+        -9.267,
+        1.751,
+        -4.693
+      ],
+      "est_pos": [
+        -9.126,
+        9.348,
+        -4.75
+      ]
+    },
+    {
+      "query_idx": 55,
+      "image_name": "navvis_2022-06-21_09.28.22__00517-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 18.16,
+      "r_err_deg": 8.93,
+      "inliers": 78,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 839.6,
+      "gt_pos": [
+        -9.768,
+        1.759,
+        -1.973
+      ],
+      "est_pos": [
+        -9.796,
+        1.708,
+        -1.801
+      ]
+    },
+    {
+      "query_idx": 56,
+      "image_name": "navvis_2022-06-21_09.28.22__00519-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 1.77,
+      "r_err_deg": 0.86,
+      "inliers": 682,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 1087.8,
+      "gt_pos": [
+        -8.427,
+        1.766,
+        0.365
+      ],
+      "est_pos": [
+        -8.441,
+        1.775,
+        0.359
+      ]
+    },
+    {
+      "query_idx": 57,
+      "image_name": "navvis_2022-06-21_09.28.22__00521-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 1,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 265.2,
+      "gt_pos": [
+        -6.256,
+        1.767,
+        -1.049
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 58,
+      "image_name": "navvis_2022-06-21_09.28.22__00523-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 663.34,
+      "r_err_deg": 25.72,
+      "inliers": 17,
+      "gt_floor": 1,
+      "est_floor": 2,
+      "floor_correct": false,
+      "latency_ms": 547.6,
+      "gt_pos": [
+        -5.511,
+        0.566,
+        -3.115
+      ],
+      "est_pos": [
+        -5.024,
+        5.835,
+        -7.116
+      ]
+    },
+    {
+      "query_idx": 59,
+      "image_name": "navvis_2022-06-21_09.28.22__00728-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 2.76,
+      "r_err_deg": 0.54,
+      "inliers": 1191,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 991.9,
+      "gt_pos": [
+        -6.321,
+        1.197,
+        7.734
+      ],
+      "est_pos": [
+        -6.316,
+        1.2,
+        7.707
+      ]
+    },
+    {
+      "query_idx": 60,
+      "image_name": "navvis_2022-06-21_09.28.22__00730-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 1.51,
+      "r_err_deg": 0.41,
+      "inliers": 639,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 830.6,
+      "gt_pos": [
+        -5.349,
+        1.79,
+        6.722
+      ],
+      "est_pos": [
+        -5.363,
+        1.791,
+        6.726
+      ]
+    },
+    {
+      "query_idx": 61,
+      "image_name": "navvis_2022-06-21_09.28.22__00732-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 75.97,
+      "r_err_deg": 18.47,
+      "inliers": 37,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 730.8,
+      "gt_pos": [
+        -5.245,
+        1.807,
+        8.116
+      ],
+      "est_pos": [
+        -4.617,
+        2.228,
+        8.184
+      ]
+    },
+    {
+      "query_idx": 62,
+      "image_name": "navvis_2022-06-21_09.28.22__00734-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 4.8,
+      "r_err_deg": 3.57,
+      "inliers": 85,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 746.5,
+      "gt_pos": [
+        -4.012,
+        1.806,
+        8.622
+      ],
+      "est_pos": [
+        -4.027,
+        1.804,
+        8.668
+      ]
+    },
+    {
+      "query_idx": 63,
+      "image_name": "navvis_2022-06-21_09.28.22__00736-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 1,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 481.7,
+      "gt_pos": [
+        -3.335,
+        1.807,
+        6.659
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 64,
+      "image_name": "navvis_2022-06-21_09.28.22__00738-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 1,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 694.0,
+      "gt_pos": [
+        -4.008,
+        1.785,
+        4.875
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 65,
+      "image_name": "navvis_2022-06-21_09.28.22__00740-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 129.23,
+      "r_err_deg": 17.97,
+      "inliers": 64,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 806.3,
+      "gt_pos": [
+        -6.341,
+        1.791,
+        4.486
+      ],
+      "est_pos": [
+        -5.143,
+        1.908,
+        4.956
+      ]
+    },
+    {
+      "query_idx": 66,
+      "image_name": "navvis_2022-06-21_09.28.22__00742-cam2__center.jpg",
+      "success": false,
+      "t_err_cm": 999.0,
+      "r_err_deg": 180.0,
+      "inliers": 0,
+      "gt_floor": 1,
+      "est_floor": -1,
+      "floor_correct": false,
+      "latency_ms": 396.3,
+      "gt_pos": [
+        -7.192,
+        1.767,
+        3.069
+      ],
+      "est_pos": null
+    },
+    {
+      "query_idx": 67,
+      "image_name": "navvis_2022-06-21_09.28.22__00744-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 2.58,
+      "r_err_deg": 0.53,
+      "inliers": 190,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 718.9,
+      "gt_pos": [
+        -7.815,
+        1.771,
+        1.495
+      ],
+      "est_pos": [
+        -7.823,
+        1.75,
+        1.507
+      ]
+    },
+    {
+      "query_idx": 68,
+      "image_name": "navvis_2022-06-21_09.28.22__00746-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 535.59,
+      "r_err_deg": 74.2,
+      "inliers": 11,
+      "gt_floor": 1,
+      "est_floor": 2,
+      "floor_correct": false,
+      "latency_ms": 468.9,
+      "gt_pos": [
+        -8.09,
+        1.758,
+        -1.129
+      ],
+      "est_pos": [
+        -7.647,
+        6.996,
+        -2.158
+      ]
+    },
+    {
+      "query_idx": 69,
+      "image_name": "navvis_2022-06-21_09.28.22__00748-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 3.06,
+      "r_err_deg": 1.07,
+      "inliers": 508,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 1071.9,
+      "gt_pos": [
+        -8.022,
+        1.753,
+        -2.682
+      ],
+      "est_pos": [
+        -8.024,
+        1.747,
+        -2.653
+      ]
+    },
+    {
+      "query_idx": 70,
+      "image_name": "navvis_2022-06-21_09.28.22__00750-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 5.85,
+      "r_err_deg": 0.76,
+      "inliers": 694,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 983.1,
+      "gt_pos": [
+        -7.118,
+        1.746,
+        -5.434
+      ],
+      "est_pos": [
+        -7.152,
+        1.793,
+        -5.435
+      ]
+    },
+    {
+      "query_idx": 71,
+      "image_name": "navvis_2022-06-21_09.28.22__00752-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 4.39,
+      "r_err_deg": 0.53,
+      "inliers": 1043,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 1013.5,
+      "gt_pos": [
+        -6.537,
+        1.751,
+        -8.216
+      ],
+      "est_pos": [
+        -6.545,
+        1.721,
+        -8.185
+      ]
+    },
+    {
+      "query_idx": 72,
+      "image_name": "navvis_2022-06-21_09.28.22__00754-cam2__center.jpg",
+      "success": true,
+      "t_err_cm": 55.37,
+      "r_err_deg": 67.14,
+      "inliers": 8,
+      "gt_floor": 1,
+      "est_floor": 1,
+      "floor_correct": true,
+      "latency_ms": 748.4,
+      "gt_pos": [
+        -5.682,
+        1.765,
+        -10.42
+      ],
+      "est_pos": [
+        -5.373,
+        1.93,
+        -9.991
+      ]
+    }
+  ]
+}
