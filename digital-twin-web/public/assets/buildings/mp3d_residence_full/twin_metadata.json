@@ -1,0 +1,249 @@
+{
+  "id": "mp3d_residence_full",
+  "title": "Full 3-Floor Architectural Residence",
+  "source": "Matterport3D Full Building (1LXtFkjw3qL \u00b7 131 Viewpoints \u00b7 100% Real 4K WebP)",
+  "bounds": {
+    "min": [
+      -9.21,
+      -3.27,
+      -5.72
+    ],
+    "max": [
+      5.53,
+      6.58,
+      18.87
+    ]
+  },
+  "dollhouse_url": "/assets/buildings/mp3d_residence_full/dollhouse_points.bin?v=full1",
+  "walls_url": "/assets/buildings/mp3d_residence_full/dollhouse_walls.json?v=full1",
+  "floors": [
+    {
+      "id": "floor_1",
+      "index": 0,
+      "label": "Floor 1",
+      "camera_y": -1.657,
+      "y_min": -3.222,
+      "y_max": 1.113,
+      "station_count": 46,
+      "default_view": {
+        "position": [
+          -1.0,
+          -1.66,
+          9.188
+        ],
+        "station_id": 44
+      }
+    },
+    {
+      "id": "floor_2",
+      "index": 1,
+      "label": "Floor 2",
+      "camera_y": 1.354,
+      "y_min": -1.112,
+      "y_max": 4.322,
+      "station_count": 63,
+      "default_view": {
+        "position": [
+          -7.069,
+          1.329,
+          10.75
+        ],
+        "station_id": 89
+      }
+    },
+    {
+      "id": "floor_3",
+      "index": 2,
+      "label": "Floor 3",
+      "camera_y": 4.67,
+      "y_min": 2.041,
+      "y_max": 6.225,
+      "station_count": 22,
+      "default_view": {
+        "position": [
+          -2.213,
+          4.674,
+          6.748
+        ],
+        "station_id": 41
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "f1_z1",
+      "name": "1F Entry Hallway",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 119,
+      "pos": [
+        -5.354,
+        -1.665,
+        9.805
+      ],
+      "count": 5
+    },
+    {
+      "id": "f1_z2",
+      "name": "1F Living & Lounge",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 37,
+      "pos": [
+        -4.536,
+        -1.661,
+        16.164
+      ],
+      "count": 5
+    },
+    {
+      "id": "f1_z3",
+      "name": "1F Guest Suite",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 124,
+      "pos": [
+        -0.48,
+        -1.659,
+        7.467
+      ],
+      "count": 9
+    },
+    {
+      "id": "f1_z4",
+      "name": "1F Garden & Terrace",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 118,
+      "pos": [
+        -0.802,
+        -1.11,
+        0.129
+      ],
+      "count": 16
+    },
+    {
+      "id": "f1_z5",
+      "name": "1F Lower Stairs",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 101,
+      "pos": [
+        -0.892,
+        -1.664,
+        13.577
+      ],
+      "count": 11
+    },
+    {
+      "id": "f2_z1",
+      "name": "2F Glass Gallery",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 84,
+      "pos": [
+        -4.9,
+        1.325,
+        13.433
+      ],
+      "count": 13
+    },
+    {
+      "id": "f2_z2",
+      "name": "2F Main Living Room",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 7,
+      "pos": [
+        -4.299,
+        1.359,
+        7.089
+      ],
+      "count": 15
+    },
+    {
+      "id": "f2_z3",
+      "name": "2F Dining & Kitchen",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 36,
+      "pos": [
+        -0.628,
+        1.944,
+        -0.473
+      ],
+      "count": 12
+    },
+    {
+      "id": "f2_z4",
+      "name": "2F Study & Corridor",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 122,
+      "pos": [
+        1.182,
+        1.344,
+        11.299
+      ],
+      "count": 10
+    },
+    {
+      "id": "f2_z5",
+      "name": "2F Mid Stairwell",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 121,
+      "pos": [
+        1.451,
+        1.369,
+        3.972
+      ],
+      "count": 13
+    },
+    {
+      "id": "f3_z1",
+      "name": "3F Master Loft",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "station_id": 8,
+      "pos": [
+        -0.317,
+        4.664,
+        14.13
+      ],
+      "count": 10
+    },
+    {
+      "id": "f3_z2",
+      "name": "3F Upper Corridor",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "station_id": 50,
+      "pos": [
+        -0.701,
+        4.659,
+        4.728
+      ],
+      "count": 12
+    }
+  ],
+  "default_view": {
+    "position": [
+      -1.076,
+      1.356,
+      9.065
+    ],
+    "station_id": 128
+  },
+  "minimap": {
+    "x_min": -9.681,
+    "x_max": 6.002,
+    "z_min": -6.188,
+    "z_max": 19.337,
+    "images": {
+      "floor_1": "/assets/buildings/mp3d_residence_full/map_floor_1.png",
+      "floor_2": "/assets/buildings/mp3d_residence_full/map_floor_2.png",
+      "floor_3": "/assets/buildings/mp3d_residence_full/map_floor_3.png"
+    }
+  }
+}

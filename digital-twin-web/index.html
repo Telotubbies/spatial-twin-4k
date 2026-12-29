@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CAB Building · 3-Floor Digital Twin</title>
+    <title>Spatial Twin 4K · Full 3-Floor Building</title>
     <link
       rel="icon"
       type="image/svg+xml"
@@ -17,42 +17,67 @@
     />
   </head>
   <body>
-    <main id="viewport" aria-label="3-Floor 4K Digital Twin Walkthrough"></main>
+    <main id="viewport" aria-label="Full 3-Floor 3D Building & 4K Walkthrough"></main>
 
     <div id="loading-overlay" role="status" aria-live="polite">
       <div class="loading-box">
-        <div class="loading-title">4K Spatial Twin</div>
-        <div class="loading-sub" id="loading-status">Loading 3-floor 4K walkthrough…</div>
+        <div class="loading-title">Spatial Twin 4K</div>
+        <div class="loading-sub" id="loading-status">Loading 3-floor building scan…</div>
         <div class="progress-track"><div class="progress-fill" id="loading-bar"></div></div>
       </div>
     </div>
 
-    <!-- Top-Left: Building & Floor Identity -->
+    <!-- Top-Left: Building, Floor & Zone Identity -->
     <aside class="spatial-header" aria-label="Current location">
       <span class="signal-dot" aria-hidden="true"></span>
       <div class="header-titles">
-        <div class="floor-readout" id="hud-floor">Floor 2 (Level F)</div>
-        <div class="sub-readout" id="hud-station">4K Walkthrough · 28 viewpoints</div>
+        <div class="floor-readout" id="hud-floor">Full 3-Floor Residence</div>
+        <div class="sub-readout" id="hud-station">Loading 131 viewpoints…</div>
       </div>
     </aside>
 
-    <!-- Top-Right: Building Switcher & Floor Plan Trigger -->
+    <!-- Active Route / Ruler Status Banner (hidden unless active) -->
+    <div class="status-banner" id="status-banner" hidden>
+      <span id="status-text"></span>
+      <button type="button" class="banner-clear" id="btn-clear-status" title="Clear">×</button>
+    </div>
+
+    <!-- Top-Right: Building Switcher, Rooms/Wayfinding & Floor Plan -->
     <div class="corner-actions">
       <select class="icon-pill building-select" id="building-select" aria-label="Select building">
-        <option value="mp3d_residence">Modern 3F Residence (4K)</option>
-        <option value="mp3d_suite">Luxury Suite (4K · Sharpest)</option>
-        <option value="eth_cab">ETH CAB 3-Floor</option>
+        <option value="cad_2d_spatiallm">2D-to-CAD House (SpatialLM AI · .dxf)</option>
+        <option value="cad_2d_house">2D-to-CAD House (Hybrid CAD · 3D Furn)</option>
+        <option value="mp3d_residence_full">Full 3F Residence (131 pts · 4K)</option>
+        <option value="mp3d_suite">Luxury Suite (4K · 40 pts)</option>
+        <option value="eth_cab">ETH CAB 3-Floor (28 pts)</option>
       </select>
+      <a class="icon-pill" id="btn-dxf-download" href="#" download hidden title="Download AutoCAD / Blender DXF blueprint">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>DXF</span>
+      </a>
+      <button class="icon-pill" id="btn-rooms-toggle" type="button" aria-expanded="false" aria-controls="rooms-popover" title="Rooms & multi-floor route (N)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"/></svg>
+        <span>Rooms</span>
+      </button>
       <button class="icon-pill" id="btn-map-toggle" type="button" aria-expanded="false" aria-controls="map-popover" title="Open floor plan (M)">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
         <span>Floor plan</span>
       </button>
     </div>
 
+    <!-- Popover: Room Directory & Multi-Floor A* Wayfinding -->
+    <section class="popover rooms-pop" id="rooms-popover" hidden>
+      <div class="pop-head">
+        <span>Rooms &amp; Wayfinding</span>
+        <span class="pop-hint">Multi-floor A*</span>
+      </div>
+      <div class="rooms-list" id="rooms-list"></div>
+    </section>
+
     <!-- Popover: Interactive 2D Floor Plan -->
     <section class="popover" id="map-popover" hidden>
       <div class="pop-head">
-        <span id="minimap-label">Floor 2 plan</span>
+        <span id="minimap-label">Floor plan</span>
         <span class="pop-hint">Click to jump</span>
       </div>
       <div class="minimap-frame">
@@ -60,13 +85,19 @@
       </div>
     </section>
 
-    <!-- Bottom-Left: Vertical 3-Floor Elevator -->
+    <!-- Bottom-Left: Vertical Floor Elevator (All / 3F / 2F / 1F) -->
     <aside class="floor-elevator" aria-label="Select floor">
       <div class="elevator-stack" id="floor-buttons" role="group" aria-label="Building floors"></div>
     </aside>
 
-    <!-- Bottom-Center: Minimal Controls Hint -->
-    <div class="hint-pill" aria-hidden="true">Drag to look · Click ring or press W to walk</div>
+    <!-- Bottom-Center: View Mode Switcher & Metric Ruler -->
+    <nav class="mode-dock" aria-label="View mode">
+      <button type="button" class="mode-btn active" data-mode="dollhouse">Dollhouse</button>
+      <button type="button" class="mode-btn" data-mode="xray">X-Ray</button>
+      <button type="button" class="mode-btn" data-mode="walk">Walkthrough</button>
+      <span class="dock-sep" aria-hidden="true"></span>
+      <button type="button" class="mode-btn" id="btn-measure" title="Metric ruler (R)">Measure</button>
+    </nav>
 
     <script type="module" src="/src/main.js"></script>
   </body>

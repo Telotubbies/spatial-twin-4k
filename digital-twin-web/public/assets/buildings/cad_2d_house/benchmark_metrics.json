@@ -1,0 +1,85 @@
+{
+  "input_frames": 24,
+  "gpu": "Colab Tesla T4 (VGGT+SpatialLM) + Local CPU (0.00 CU Geometry)",
+  "stage0_vggt": {
+    "sec": 201.3,
+    "peak_vram_gb": 9.48,
+    "clean_points": 256977,
+    "ceil_height_m": 2.9,
+    "raw_wall_planarity_cm": 1.56
+  },
+  "methods": {
+    "m1_vggt_tsdf": {
+      "glb": "m1_vggt_tsdf.glb",
+      "vertices": 23415,
+      "triangles": 40781,
+      "watertight": false,
+      "size_mb": 0.86,
+      "sec": 0.9,
+      "wall_planarity_cm": 1.52,
+      "status": "ok"
+    },
+    "m2_vggt_poisson": {
+      "glb": "m2_vggt_poisson.glb",
+      "vertices": 22197,
+      "triangles": 42238,
+      "watertight": false,
+      "size_mb": 0.86,
+      "sec": 2.2,
+      "wall_planarity_cm": 1.53,
+      "status": "ok"
+    },
+    "m4_manhattan_cad": {
+      "glb": "m4_manhattan_cad.glb",
+      "vertices": 664,
+      "triangles": 996,
+      "watertight": true,
+      "size_mb": 0.02,
+      "sec": 0.2,
+      "wall_segments": 44,
+      "openings_detected": 10,
+      "furniture_boxes": 4,
+      "interior_cells": 19,
+      "wall_planarity_cm": 0.0,
+      "dxf": "m4_manhattan_cad.dxf",
+      "status": "ok"
+    },
+    "m5_2dgs_mesh": {
+      "glb": "m5_planar_opt_mesh.glb",
+      "vertices": 6604,
+      "triangles": 10979,
+      "watertight": false,
+      "size_mb": 0.24,
+      "sec": 7.2,
+      "wall_planarity_cm": 1.64,
+      "status": "ok"
+    },
+    "m6_hybrid_cad": {
+      "glb": "m6_hybrid_cad.glb",
+      "vertices": 2874,
+      "triangles": 4373,
+      "shell_triangles": 948,
+      "furniture_triangles": 3425,
+      "furniture_objects": 11,
+      "watertight": true,
+      "wall_planarity_cm": 0.0,
+      "size_mb": 0.1,
+      "sec": 0.4,
+      "status": "ok"
+    },
+    "m3_spatiallm_cad": {
+      "glb": "m3_spatiallm_cad.glb",
+      "vertices": 392,
+      "triangles": 588,
+      "watertight": true,
+      "size_mb": 0.02,
+      "sec": 36.1,
+      "walls": 18,
+      "doors_windows": 6,
+      "furniture_boxes": 14,
+      "wall_planarity_cm": 0.0,
+      "dxf": "m3_spatiallm_cad.dxf",
+      "status": "ok"
+    }
+  }
+}

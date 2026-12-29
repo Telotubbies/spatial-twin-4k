@@ -90,7 +90,10 @@ export class StreetViewEngine {
     if (!station) return;
     for (const nb of station.neighbors.slice(0, 4)) {
       const s = this.stationMap.get(nb.id);
-      if (s) this.loadTexture(s.pano_url).catch(() => {});
+      if (s) {
+        if (s.preview_url) this.loadTexture(s.preview_url).catch(() => {});
+        this.loadTexture(s.pano_url).catch(() => {});
+      }
     }
   }
 
@@ -151,7 +154,23 @@ export class StreetViewEngine {
   async jumpToStation(stationId, animate = true, lookYawDeg = null) {
     const st = this.stationMap.get(stationId);
     if (!st) return;
-    const tex = await this.loadTexture(st.pano_url);
+
+    // Progressive 2-stage loader: show instant 1K preview if available, then seamlessly swap in 4K!
+    const fastUrl = st.preview_url && !this.texCache.has(st.pano_url) ? st.preview_url : st.pano_url;
+    const tex = await this.loadTexture(fastUrl);
+
+    const upgradeTo4K = () => {
+      if (fastUrl === st.pano_url) return;
+      const targetId = st.id;
+      this.loadTexture(st.pano_url)
+        .then((hiTex) => {
+          if (this.currentId === targetId && !this.transition) {
+            this.matA.map = hiTex;
+            this.matA.needsUpdate = true;
+          }
+        })
+        .catch(() => {});
+    };
 
     if (!animate || !this.matA.map) {
       this.currentId = st.id;
@@ -173,11 +192,13 @@ export class StreetViewEngine {
       this.rebuildHotspots();
       this.preloadNeighbors(st);
       this.onStationChange?.(st);
+      upgradeTo4K();
       return;
     }
 
     // Smooth Google Street View zoom-glide crossfade!
     const prevSt = this.stationMap.get(this.currentId) || st;
+    upgradeTo4K();
     this.matB.map = tex;
     this.matB.opacity = 0.0;
     this.matB.needsUpdate = true;

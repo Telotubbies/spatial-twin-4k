@@ -1,0 +1,41 @@
+{
+  "building_id": "cad_2d_house",
+  "name": "2D-to-CAD House (VGGT + SpatialLM)",
+  "cad_mode": true,
+  "cad_glb_url": "/assets/buildings/cad_2d_house/m6_hybrid_cad.glb",
+  "cad_ai_glb_url": "/assets/buildings/cad_2d_house/m3_spatiallm_cad.glb",
+  "dxf_url": "/assets/buildings/cad_2d_house/m4_manhattan_cad.dxf",
+  "ai_dxf_url": "/assets/buildings/cad_2d_house/m3_spatiallm_cad.dxf",
+  "cad_stats": {
+    "hybrid_triangles": 4373,
+    "ai_walls": 18,
+    "ai_openings": 6,
+    "ai_furniture": 14,
+    "wall_planarity_cm": 0.0
+  },
+  "floors": [
+    {
+      "id": "floor_1",
+      "label": "Floor 1 (CAD)",
+      "camera_y": 1.45,
+      "default_view": {
+        "position": [
+          0.0,
+          1.45,
+          0.0
+        ],
+        "station_id": 0
+      }
+    }
+  ],
+  "rooms": [],
+  "minimap": {
+    "x_min": -2.427,
+    "x_max": 3.721,
+    "z_min": -4.662,
+    "z_max": 7.034,
+    "images": {
+      "floor_1": "/assets/buildings/cad_2d_house/map_floor_1.png"
+    }
+  }
+}

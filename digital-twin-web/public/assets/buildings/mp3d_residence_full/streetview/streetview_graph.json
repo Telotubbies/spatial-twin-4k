@@ -1,0 +1,5052 @@
+{
+  "building": "Full 3-Floor Residence (131 pts)",
+  "scan": "1LXtFkjw3qL",
+  "stations": [
+    {
+      "id": 0,
+      "vid": "187589bb7d4644f2943079fb949c0be9",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.578,
+        1.38,
+        4.391
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_000.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_000.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_000.png?v=full1",
+      "neighbors": [
+        {
+          "id": 117,
+          "dist": 1.113,
+          "stair": false
+        },
+        {
+          "id": 10,
+          "dist": 1.558,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -0.7,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 1,
+      "vid": "9d0091e93633403c910577b4221e353c",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -6.905,
+        1.331,
+        11.69
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_001.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_001.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_001.png?v=full1",
+      "neighbors": [
+        {
+          "id": 89,
+          "dist": 0.954,
+          "stair": false
+        },
+        {
+          "id": 111,
+          "dist": 1.062,
+          "stair": false
+        },
+        {
+          "id": 5,
+          "dist": 1.851,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 2.309,
+          "stair": false
+        },
+        {
+          "id": 84,
+          "dist": 2.657,
+          "stair": false
+        },
+        {
+          "id": 39,
+          "dist": 3.24,
+          "stair": false
+        },
+        {
+          "id": 88,
+          "dist": 3.619,
+          "stair": false
+        },
+        {
+          "id": 91,
+          "dist": 4.701,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 49.0,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 2,
+      "vid": "e5bfa9c293cd44e1b14953500462dd72",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.422,
+        -1.112,
+        0.133
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_002.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_002.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_002.png?v=full1",
+      "neighbors": [
+        {
+          "id": 100,
+          "dist": 1.308,
+          "stair": false
+        },
+        {
+          "id": 57,
+          "dist": 1.516,
+          "stair": false
+        },
+        {
+          "id": 70,
+          "dist": 1.685,
+          "stair": true
+        },
+        {
+          "id": 28,
+          "dist": 2.145,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -129.5,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 3,
+      "vid": "d962509cdba64e6ca76a6228582eb901",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.226,
+        -1.655,
+        5.986
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_003.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_003.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_003.png?v=full1",
+      "neighbors": [
+        {
+          "id": 22,
+          "dist": 1.052,
+          "stair": false
+        },
+        {
+          "id": 124,
+          "dist": 1.641,
+          "stair": false
+        },
+        {
+          "id": 86,
+          "dist": 2.295,
+          "stair": false
+        },
+        {
+          "id": 81,
+          "dist": 2.625,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -92.6,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 4,
+      "vid": "e10d6b636ed94caa87771f92b1251868",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -6.092,
+        -1.668,
+        6.943
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_004.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_004.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_004.png?v=full1",
+      "neighbors": [
+        {
+          "id": 56,
+          "dist": 2.148,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 102.1,
+      "zone": "1F Entry Hallway"
+    },
+    {
+      "id": 5,
+      "vid": "7a663a2787474bc2b09a4e8b21325141",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -6.364,
+        1.321,
+        13.46
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_005.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_005.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_005.png?v=full1",
+      "neighbors": [
+        {
+          "id": 111,
+          "dist": 1.133,
+          "stair": false
+        },
+        {
+          "id": 51,
+          "dist": 1.307,
+          "stair": false
+        },
+        {
+          "id": 84,
+          "dist": 1.464,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 1.851,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 2.491,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 134.8,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 6,
+      "vid": "2816e163791e4878804d6b7476b9dddd",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.293,
+        4.655,
+        7.109
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_006.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_006.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_006.png?v=full1",
+      "neighbors": [
+        {
+          "id": 120,
+          "dist": 1.952,
+          "stair": false
+        },
+        {
+          "id": 79,
+          "dist": 2.183,
+          "stair": false
+        },
+        {
+          "id": 115,
+          "dist": 2.359,
+          "stair": false
+        },
+        {
+          "id": 50,
+          "dist": 3.106,
+          "stair": false
+        },
+        {
+          "id": 41,
+          "dist": 3.525,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -120.2,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 7,
+      "vid": "3c8c9d438bdd4ebaad5a0d0e93a43c0f",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.299,
+        1.359,
+        7.089
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_007.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_007.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_007.png?v=full1",
+      "neighbors": [
+        {
+          "id": 83,
+          "dist": 0.794,
+          "stair": false
+        },
+        {
+          "id": 10,
+          "dist": 1.179,
+          "stair": false
+        },
+        {
+          "id": 114,
+          "dist": 1.656,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 1.944,
+          "stair": false
+        },
+        {
+          "id": 39,
+          "dist": 2.44,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 2.824,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -54.3,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 8,
+      "vid": "3adc93014dad46b6879d8d7b6922f02c",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -0.317,
+        4.664,
+        14.13
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_008.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_008.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_008.png?v=full1",
+      "neighbors": [
+        {
+          "id": 92,
+          "dist": 1.779,
+          "stair": false
+        },
+        {
+          "id": 13,
+          "dist": 2.435,
+          "stair": false
+        },
+        {
+          "id": 65,
+          "dist": 2.873,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -91.4,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 9,
+      "vid": "a3fe827d49db4f7caa076c313434d418",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.383,
+        2.122,
+        0.378
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_009.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_009.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_009.png?v=full1",
+      "neighbors": [
+        {
+          "id": 40,
+          "dist": 1.06,
+          "stair": false
+        },
+        {
+          "id": 66,
+          "dist": 1.172,
+          "stair": true
+        }
+      ],
+      "init_yaw_deg": -0.6,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 10,
+      "vid": "cc25797eeb974e54ae3f1fc30e0d19ef",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.598,
+        1.381,
+        5.949
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_010.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_010.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_010.png?v=full1",
+      "neighbors": [
+        {
+          "id": 7,
+          "dist": 1.179,
+          "stair": false
+        },
+        {
+          "id": 0,
+          "dist": 1.558,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 179.3,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 11,
+      "vid": "0993008242df4171b26c1bf92ff5e845",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        2.915,
+        1.341,
+        11.11
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_011.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_011.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_011.png?v=full1",
+      "neighbors": [
+        {
+          "id": 102,
+          "dist": 1.916,
+          "stair": false
+        },
+        {
+          "id": 90,
+          "dist": 1.99,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -0.1,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 12,
+      "vid": "6c15ae9a3fc24613b9fcedb3da80aee5",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.239,
+        1.365,
+        4.047
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_012.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_012.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_012.png?v=full1",
+      "neighbors": [
+        {
+          "id": 98,
+          "dist": 1.151,
+          "stair": false
+        },
+        {
+          "id": 121,
+          "dist": 1.79,
+          "stair": false
+        },
+        {
+          "id": 18,
+          "dist": 1.994,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 177.9,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 13,
+      "vid": "483b844778c545d899860802e9c5c9d5",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -2.751,
+        4.681,
+        14.071
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_013.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_013.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_013.png?v=full1",
+      "neighbors": [
+        {
+          "id": 65,
+          "dist": 0.476,
+          "stair": false
+        },
+        {
+          "id": 29,
+          "dist": 1.302,
+          "stair": false
+        },
+        {
+          "id": 8,
+          "dist": 2.435,
+          "stair": false
+        },
+        {
+          "id": 55,
+          "dist": 3.156,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 88.6,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 14,
+      "vid": "ec43700aa7b34d48a20f6cdd45dc6a55",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.149,
+        1.27,
+        -0.854
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_014.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_014.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_014.png?v=full1",
+      "neighbors": [
+        {
+          "id": 112,
+          "dist": 1.819,
+          "stair": false
+        },
+        {
+          "id": 103,
+          "dist": 2.004,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -177.9,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 15,
+      "vid": "87f68627d919449995ed93f6ae72e6ab",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -0.698,
+        4.709,
+        4.313
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_015.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_015.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_015.png?v=full1",
+      "neighbors": [
+        {
+          "id": 50,
+          "dist": 0.418,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -0.4,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 16,
+      "vid": "1e649cc84c9043b69e2367b7d5aeecf2",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        0.298,
+        1.352,
+        6.403
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_016.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_016.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_016.png?v=full1",
+      "neighbors": [
+        {
+          "id": 69,
+          "dist": 1.621,
+          "stair": false
+        },
+        {
+          "id": 19,
+          "dist": 1.862,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 2.996,
+          "stair": false
+        },
+        {
+          "id": 23,
+          "dist": 4.037,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -27.3,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 17,
+      "vid": "03a8325e3b054e3fad7e1e7091f9d283",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -2.988,
+        1.364,
+        14.467
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_017.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_017.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_017.png?v=full1",
+      "neighbors": [
+        {
+          "id": 88,
+          "dist": 1.211,
+          "stair": false
+        },
+        {
+          "id": 71,
+          "dist": 1.296,
+          "stair": false
+        },
+        {
+          "id": 21,
+          "dist": 1.796,
+          "stair": false
+        },
+        {
+          "id": 67,
+          "dist": 3.18,
+          "stair": false
+        },
+        {
+          "id": 76,
+          "dist": 3.419,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 176.5,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 18,
+      "vid": "3eb5c4d7ad9a4805b0470cf5f9e3b17c",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.313,
+        1.369,
+        2.054
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_018.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_018.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_018.png?v=full1",
+      "neighbors": [
+        {
+          "id": 112,
+          "dist": 1.153,
+          "stair": false
+        },
+        {
+          "id": 12,
+          "dist": 1.994,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -2.1,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 19,
+      "vid": "7ce4382def52411ba706d50d2377447b",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -1.557,
+        1.361,
+        6.569
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_019.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_019.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_019.png?v=full1",
+      "neighbors": [
+        {
+          "id": 74,
+          "dist": 1.706,
+          "stair": false
+        },
+        {
+          "id": 16,
+          "dist": 1.862,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 2.542,
+          "stair": false
+        },
+        {
+          "id": 69,
+          "dist": 3.155,
+          "stair": false
+        },
+        {
+          "id": 123,
+          "dist": 3.722,
+          "stair": false
+        },
+        {
+          "id": 77,
+          "dist": 4.628,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 10.9,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 20,
+      "vid": "3678af49806f4220b821c23d4ec3d33b",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.761,
+        -1.665,
+        10.582
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_020.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_020.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_020.png?v=full1",
+      "neighbors": [
+        {
+          "id": 44,
+          "dist": 1.414,
+          "stair": false
+        },
+        {
+          "id": 107,
+          "dist": 1.744,
+          "stair": false
+        },
+        {
+          "id": 108,
+          "dist": 1.928,
+          "stair": false
+        },
+        {
+          "id": 125,
+          "dist": 1.969,
+          "stair": false
+        },
+        {
+          "id": 46,
+          "dist": 2.041,
+          "stair": false
+        },
+        {
+          "id": 61,
+          "dist": 2.42,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -136.2,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 21,
+      "vid": "8d0cc65b2a484591a97b9a8282809f50",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -2.422,
+        1.36,
+        16.171
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_021.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_021.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_021.png?v=full1",
+      "neighbors": [
+        {
+          "id": 17,
+          "dist": 1.796,
+          "stair": false
+        },
+        {
+          "id": 106,
+          "dist": 2.809,
+          "stair": false
+        },
+        {
+          "id": 71,
+          "dist": 2.891,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 87.0,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 22,
+      "vid": "d7ec37565be24b1ca1d4f99c34fc1632",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.76,
+        -1.656,
+        5.62
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_022.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_022.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_022.png?v=full1",
+      "neighbors": [
+        {
+          "id": 3,
+          "dist": 1.052,
+          "stair": false
+        },
+        {
+          "id": 81,
+          "dist": 1.655,
+          "stair": false
+        },
+        {
+          "id": 86,
+          "dist": 1.817,
+          "stair": false
+        },
+        {
+          "id": 124,
+          "dist": 1.868,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 8.6,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 23,
+      "vid": "fc94c2a0445640028200b2f96e1fe90c",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -3.027,
+        1.366,
+        8.693
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_023.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_023.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_023.png?v=full1",
+      "neighbors": [
+        {
+          "id": 85,
+          "dist": 0.948,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 1.986,
+          "stair": false
+        },
+        {
+          "id": 74,
+          "dist": 2.019,
+          "stair": false
+        },
+        {
+          "id": 67,
+          "dist": 2.61,
+          "stair": false
+        },
+        {
+          "id": 16,
+          "dist": 4.037,
+          "stair": false
+        },
+        {
+          "id": 69,
+          "dist": 4.611,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 5.1,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 24,
+      "vid": "9092fc23426942e1a94b66181a3d0fc7",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.184,
+        1.354,
+        13.865
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_024.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_024.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_024.png?v=full1",
+      "neighbors": [
+        {
+          "id": 76,
+          "dist": 1.946,
+          "stair": false
+        },
+        {
+          "id": 122,
+          "dist": 2.566,
+          "stair": false
+        },
+        {
+          "id": 106,
+          "dist": 2.582,
+          "stair": false
+        },
+        {
+          "id": 71,
+          "dist": 3.699,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -18.1,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 25,
+      "vid": "2b4fc2765e164775bb82e0aaf1d0d65d",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -7.122,
+        1.322,
+        9.406
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_025.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_025.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_025.png?v=full1",
+      "neighbors": [
+        {
+          "id": 39,
+          "dist": 1.228,
+          "stair": false
+        },
+        {
+          "id": 89,
+          "dist": 1.345,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 1.831,
+          "stair": false
+        },
+        {
+          "id": 84,
+          "dist": 4.599,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 178.7,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 26,
+      "vid": "3b2ba223f6a445a6bf4561f1853e83c1",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.396,
+        3.591,
+        2.153
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_026.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_026.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_026.png?v=full1",
+      "neighbors": [
+        {
+          "id": 59,
+          "dist": 0.857,
+          "stair": false
+        },
+        {
+          "id": 66,
+          "dist": 1.133,
+          "stair": true
+        }
+      ],
+      "init_yaw_deg": -0.9,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 27,
+      "vid": "c6a181682e8f4c55b27287031ed7ddcd",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.311,
+        -1.664,
+        14.248
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_027.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_027.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_027.png?v=full1",
+      "neighbors": [
+        {
+          "id": 101,
+          "dist": 0.888,
+          "stair": false
+        },
+        {
+          "id": 48,
+          "dist": 1.292,
+          "stair": false
+        },
+        {
+          "id": 108,
+          "dist": 1.883,
+          "stair": false
+        },
+        {
+          "id": 31,
+          "dist": 2.47,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 37.5,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 28,
+      "vid": "a55a46bc13e743ca8626a97ac056b8f3",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.234,
+        -1.113,
+        -1.23
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_028.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_028.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_028.png?v=full1",
+      "neighbors": [
+        {
+          "id": 57,
+          "dist": 1.136,
+          "stair": false
+        },
+        {
+          "id": 100,
+          "dist": 1.265,
+          "stair": false
+        },
+        {
+          "id": 118,
+          "dist": 1.473,
+          "stair": false
+        },
+        {
+          "id": 75,
+          "dist": 1.686,
+          "stair": false
+        },
+        {
+          "id": 2,
+          "dist": 2.145,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 50.5,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 29,
+      "vid": "9f604c054f8f4a0da5778d3c0b36575d",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -2.039,
+        4.774,
+        15.157
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_029.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_029.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_029.png?v=full1",
+      "neighbors": [
+        {
+          "id": 13,
+          "dist": 1.302,
+          "stair": false
+        },
+        {
+          "id": 65,
+          "dist": 1.458,
+          "stair": false
+        },
+        {
+          "id": 113,
+          "dist": 1.713,
+          "stair": false
+        },
+        {
+          "id": 55,
+          "dist": 4.325,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 3.3,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 30,
+      "vid": "45af9f44b1d041159dd1ded3c28e8457",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.417,
+        4.652,
+        15.119
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_030.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_030.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_030.png?v=full1",
+      "neighbors": [
+        {
+          "id": 95,
+          "dist": 1.024,
+          "stair": false
+        },
+        {
+          "id": 92,
+          "dist": 1.155,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 178.2,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 31,
+      "vid": "74bbacaafe014759bb9a6cc694d72516",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.194,
+        -1.66,
+        16.206
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_031.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_031.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_031.png?v=full1",
+      "neighbors": [
+        {
+          "id": 48,
+          "dist": 1.517,
+          "stair": false
+        },
+        {
+          "id": 72,
+          "dist": 1.714,
+          "stair": false
+        },
+        {
+          "id": 27,
+          "dist": 2.47,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -142.5,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 32,
+      "vid": "571d716b0cdd430d99c63474c34f0c9c",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.443,
+        4.678,
+        3.851
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_032.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_032.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_032.png?v=full1",
+      "neighbors": [
+        {
+          "id": 126,
+          "dist": 0.843,
+          "stair": false
+        },
+        {
+          "id": 59,
+          "dist": 1.172,
+          "stair": false
+        },
+        {
+          "id": 120,
+          "dist": 1.31,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -1.3,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 33,
+      "vid": "a6ce5d580416478b847a83a2c537a637",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.341,
+        1.023,
+        3.154
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_033.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_033.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_033.png?v=full1",
+      "neighbors": [
+        {
+          "id": 62,
+          "dist": 0.87,
+          "stair": false
+        },
+        {
+          "id": 121,
+          "dist": 0.895,
+          "stair": false
+        },
+        {
+          "id": 98,
+          "dist": 2.752,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 41.7,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 34,
+      "vid": "b8196686626248beb76ea7c31e6e44e2",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.614,
+        4.644,
+        11.317
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_034.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_034.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_034.png?v=full1",
+      "neighbors": [
+        {
+          "id": 79,
+          "dist": 2.043,
+          "stair": false
+        },
+        {
+          "id": 92,
+          "dist": 2.653,
+          "stair": false
+        },
+        {
+          "id": 55,
+          "dist": 4.522,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -3.5,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 35,
+      "vid": "0927e4d3dc3e4c8590fd3f7dc512a130",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -7.081,
+        1.321,
+        7.575
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_035.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_035.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_035.png?v=full1",
+      "neighbors": [
+        {
+          "id": 39,
+          "dist": 1.231,
+          "stair": false
+        },
+        {
+          "id": 114,
+          "dist": 1.258,
+          "stair": false
+        },
+        {
+          "id": 99,
+          "dist": 1.274,
+          "stair": false
+        },
+        {
+          "id": 25,
+          "dist": 1.831,
+          "stair": false
+        },
+        {
+          "id": 7,
+          "dist": 2.824,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 99.9,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 36,
+      "vid": "8e1fa462cea64696aa723bbfbdb1b21e",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -0.628,
+        1.944,
+        -0.473
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_036.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_036.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_036.png?v=full1",
+      "neighbors": [
+        {
+          "id": 64,
+          "dist": 1.779,
+          "stair": false
+        },
+        {
+          "id": 110,
+          "dist": 1.902,
+          "stair": false
+        },
+        {
+          "id": 40,
+          "dist": 2.053,
+          "stair": false
+        },
+        {
+          "id": 42,
+          "dist": 3.265,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 95.5,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 37,
+      "vid": "dba514ffecec43bdb0a247cd898d224b",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -4.536,
+        -1.661,
+        16.164
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_037.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_037.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_037.png?v=full1",
+      "neighbors": [
+        {
+          "id": 60,
+          "dist": 1.976,
+          "stair": false
+        },
+        {
+          "id": 73,
+          "dist": 2.078,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 115.6,
+      "zone": "1F Living & Lounge"
+    },
+    {
+      "id": 38,
+      "vid": "ca38c3e0cbcf4a4992d79889e5793cb7",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -7.076,
+        -1.657,
+        10.134
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_038.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_038.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_038.png?v=full1",
+      "neighbors": [
+        {
+          "id": 119,
+          "dist": 1.753,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 100.8,
+      "zone": "1F Entry Hallway"
+    },
+    {
+      "id": 39,
+      "vid": "c3fe2f1211cf4bce8458006b7f174010",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -6.281,
+        1.319,
+        8.511
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_039.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_039.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_039.png?v=full1",
+      "neighbors": [
+        {
+          "id": 114,
+          "dist": 0.914,
+          "stair": false
+        },
+        {
+          "id": 25,
+          "dist": 1.228,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 1.231,
+          "stair": false
+        },
+        {
+          "id": 99,
+          "dist": 2.202,
+          "stair": false
+        },
+        {
+          "id": 89,
+          "dist": 2.374,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 2.406,
+          "stair": false
+        },
+        {
+          "id": 7,
+          "dist": 2.44,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 3.24,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 3.611,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 125.7,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 40,
+      "vid": "e0f025c0baa94beba57ea499e3d846c5",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.416,
+        1.957,
+        -0.669
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_040.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_040.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_040.png?v=full1",
+      "neighbors": [
+        {
+          "id": 9,
+          "dist": 1.06,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 2.053,
+          "stair": false
+        },
+        {
+          "id": 78,
+          "dist": 2.212,
+          "stair": false
+        },
+        {
+          "id": 64,
+          "dist": 2.848,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -46.1,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 41,
+      "vid": "356a6494c8034d6d845f0bba28b8effb",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -2.213,
+        4.674,
+        6.748
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_041.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_041.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_041.png?v=full1",
+      "neighbors": [
+        {
+          "id": 115,
+          "dist": 1.684,
+          "stair": false
+        },
+        {
+          "id": 80,
+          "dist": 2.355,
+          "stair": false
+        },
+        {
+          "id": 50,
+          "dist": 2.523,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 3.525,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 170.9,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 42,
+      "vid": "541ab4e8ff1f4bc8bf20775a1fb38872",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        0.321,
+        1.935,
+        2.651
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_042.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_042.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_042.png?v=full1",
+      "neighbors": [
+        {
+          "id": 58,
+          "dist": 1.003,
+          "stair": false
+        },
+        {
+          "id": 64,
+          "dist": 1.651,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 3.265,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -163.1,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 43,
+      "vid": "751a95287d8e487eac608776f5e3a546",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.081,
+        -1.118,
+        2.301
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_043.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_043.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_043.png?v=full1",
+      "neighbors": [
+        {
+          "id": 86,
+          "dist": 1.721,
+          "stair": false
+        },
+        {
+          "id": 100,
+          "dist": 2.317,
+          "stair": false
+        },
+        {
+          "id": 118,
+          "dist": 2.345,
+          "stair": false
+        },
+        {
+          "id": 57,
+          "dist": 3.683,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -157.9,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 44,
+      "vid": "0b302846f0994ec9851862b1d317d7f2",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -1.0,
+        -1.66,
+        9.188
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_044.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_044.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_044.png?v=full1",
+      "neighbors": [
+        {
+          "id": 125,
+          "dist": 1.388,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 1.414,
+          "stair": false
+        },
+        {
+          "id": 61,
+          "dist": 1.479,
+          "stair": false
+        },
+        {
+          "id": 124,
+          "dist": 1.798,
+          "stair": false
+        },
+        {
+          "id": 107,
+          "dist": 3.024,
+          "stair": false
+        },
+        {
+          "id": 93,
+          "dist": 3.515,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -169.5,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 45,
+      "vid": "0f7e0af0cb3b4c2abf62bba2fd955702",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -2.949,
+        1.957,
+        -2.818
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_045.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_045.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_045.png?v=full1",
+      "neighbors": [
+        {
+          "id": 53,
+          "dist": 2.001,
+          "stair": false
+        },
+        {
+          "id": 110,
+          "dist": 2.259,
+          "stair": false
+        },
+        {
+          "id": 109,
+          "dist": 2.268,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 92.4,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 46,
+      "vid": "9a10d725e7334967a8ca89b2a61c446e",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.343,
+        -1.665,
+        11.871
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_046.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_046.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_046.png?v=full1",
+      "neighbors": [
+        {
+          "id": 108,
+          "dist": 1.483,
+          "stair": false
+        },
+        {
+          "id": 127,
+          "dist": 1.616,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 2.041,
+          "stair": false
+        },
+        {
+          "id": 101,
+          "dist": 2.24,
+          "stair": false
+        },
+        {
+          "id": 104,
+          "dist": 2.682,
+          "stair": false
+        },
+        {
+          "id": 107,
+          "dist": 2.783,
+          "stair": false
+        },
+        {
+          "id": 116,
+          "dist": 4.392,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 20.5,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 47,
+      "vid": "9167f8d20b954ccf97b09d33762cf4d5",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.36,
+        1.945,
+        2.544
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_047.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_047.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_047.png?v=full1",
+      "neighbors": [
+        {
+          "id": 117,
+          "dist": 0.939,
+          "stair": false
+        },
+        {
+          "id": 52,
+          "dist": 1.752,
+          "stair": false
+        },
+        {
+          "id": 110,
+          "dist": 3.639,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 168.6,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 48,
+      "vid": "36127c5e30e644799c0f1a1ecd4381ca",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.165,
+        -1.658,
+        15.532
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_048.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_048.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_048.png?v=full1",
+      "neighbors": [
+        {
+          "id": 27,
+          "dist": 1.292,
+          "stair": false
+        },
+        {
+          "id": 31,
+          "dist": 1.517,
+          "stair": false
+        },
+        {
+          "id": 72,
+          "dist": 1.566,
+          "stair": false
+        },
+        {
+          "id": 101,
+          "dist": 2.086,
+          "stair": false
+        },
+        {
+          "id": 129,
+          "dist": 2.872,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 150.4,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 49,
+      "vid": "c7b097de55f242fa8bdd795d3945637d",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        2.836,
+        1.337,
+        15.695
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_049.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_049.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_049.png?v=full1",
+      "neighbors": [
+        {
+          "id": 90,
+          "dist": 2.596,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 178.3,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 50,
+      "vid": "95e9e714db234174b904782f1256c3f9",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -0.701,
+        4.659,
+        4.728
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_050.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_050.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_050.png?v=full1",
+      "neighbors": [
+        {
+          "id": 15,
+          "dist": 0.418,
+          "stair": false
+        },
+        {
+          "id": 115,
+          "dist": 1.195,
+          "stair": false
+        },
+        {
+          "id": 41,
+          "dist": 2.523,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 3.106,
+          "stair": false
+        },
+        {
+          "id": 80,
+          "dist": 4.648,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -36.8,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 51,
+      "vid": "6c58b3d5819e4ca8b896f81230477c7e",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -7.068,
+        1.326,
+        14.561
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_051.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_051.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_051.png?v=full1",
+      "neighbors": [
+        {
+          "id": 5,
+          "dist": 1.307,
+          "stair": false
+        },
+        {
+          "id": 111,
+          "dist": 1.86,
+          "stair": false
+        },
+        {
+          "id": 84,
+          "dist": 2.444,
+          "stair": false
+        },
+        {
+          "id": 91,
+          "dist": 2.846,
+          "stair": false
+        },
+        {
+          "id": 88,
+          "dist": 3.378,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 117.5,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 52,
+      "vid": "76c9116d417849c6be0f37a8b353e0d8",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.013,
+        1.945,
+        0.827
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_052.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_052.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_052.png?v=full1",
+      "neighbors": [
+        {
+          "id": 47,
+          "dist": 1.752,
+          "stair": false
+        },
+        {
+          "id": 110,
+          "dist": 2.06,
+          "stair": false
+        },
+        {
+          "id": 53,
+          "dist": 2.162,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -173.0,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 53,
+      "vid": "95064dc2001c4f64b0ccc9ab9702e35e",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.275,
+        1.952,
+        -1.319
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_053.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_053.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_053.png?v=full1",
+      "neighbors": [
+        {
+          "id": 110,
+          "dist": 1.891,
+          "stair": false
+        },
+        {
+          "id": 45,
+          "dist": 2.001,
+          "stair": false
+        },
+        {
+          "id": 52,
+          "dist": 2.162,
+          "stair": false
+        },
+        {
+          "id": 109,
+          "dist": 3.929,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 7.0,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 54,
+      "vid": "5908a457f37a470aa0e8cd389f31d438",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.793,
+        -1.117,
+        -2.709
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_054.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_054.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_054.png?v=full1",
+      "neighbors": [
+        {
+          "id": 105,
+          "dist": 1.009,
+          "stair": false
+        },
+        {
+          "id": 57,
+          "dist": 1.423,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 4.3,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 55,
+      "vid": "14a8edbbe4b14a05b1b5782a884fb6bf",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -2.89,
+        4.667,
+        10.918
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_055.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_055.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_055.png?v=full1",
+      "neighbors": [
+        {
+          "id": 80,
+          "dist": 1.918,
+          "stair": false
+        },
+        {
+          "id": 13,
+          "dist": 3.156,
+          "stair": false
+        },
+        {
+          "id": 65,
+          "dist": 3.357,
+          "stair": false
+        },
+        {
+          "id": 29,
+          "dist": 4.325,
+          "stair": false
+        },
+        {
+          "id": 34,
+          "dist": 4.522,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 2.5,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 56,
+      "vid": "ef2bbeeb20aa4059bc79a9c3b7a45a1f",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -3.991,
+        -1.663,
+        6.494
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_056.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_056.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_056.png?v=full1",
+      "neighbors": [
+        {
+          "id": 81,
+          "dist": 1.713,
+          "stair": false
+        },
+        {
+          "id": 4,
+          "dist": 2.148,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -77.9,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 57,
+      "vid": "f3d9a22621e14992b8b3fb9776f0395b",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.9,
+        -1.122,
+        -1.29
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_057.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_057.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_057.png?v=full1",
+      "neighbors": [
+        {
+          "id": 28,
+          "dist": 1.136,
+          "stair": false
+        },
+        {
+          "id": 54,
+          "dist": 1.423,
+          "stair": false
+        },
+        {
+          "id": 100,
+          "dist": 1.492,
+          "stair": false
+        },
+        {
+          "id": 2,
+          "dist": 1.516,
+          "stair": false
+        },
+        {
+          "id": 118,
+          "dist": 2.216,
+          "stair": false
+        },
+        {
+          "id": 82,
+          "dist": 2.659,
+          "stair": false
+        },
+        {
+          "id": 43,
+          "dist": 3.683,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -58.8,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 58,
+      "vid": "74d5b2290be74a1ba052b6fe2320e064",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        0.405,
+        1.376,
+        3.48
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_058.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_058.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_058.png?v=full1",
+      "neighbors": [
+        {
+          "id": 42,
+          "dist": 1.003,
+          "stair": false
+        },
+        {
+          "id": 121,
+          "dist": 1.156,
+          "stair": false
+        },
+        {
+          "id": 64,
+          "dist": 2.475,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -154.4,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 59,
+      "vid": "e60f96413bf448889377affdd919ba35",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.386,
+        4.137,
+        2.813
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_059.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_059.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_059.png?v=full1",
+      "neighbors": [
+        {
+          "id": 126,
+          "dist": 0.33,
+          "stair": false
+        },
+        {
+          "id": 26,
+          "dist": 0.857,
+          "stair": false
+        },
+        {
+          "id": 32,
+          "dist": 1.172,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 3.1,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 60,
+      "vid": "5c297f8154ee4807bbd7dea5e4e6eb21",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -6.475,
+        -1.655,
+        16.543
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_060.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_060.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_060.png?v=full1",
+      "neighbors": [
+        {
+          "id": 37,
+          "dist": 1.976,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 101.1,
+      "zone": "1F Living & Lounge"
+    },
+    {
+      "id": 61,
+      "vid": "e5c5d8fa1ad94d97bcdb74e69e938ea0",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.436,
+        -1.664,
+        8.835
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_061.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_061.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_061.png?v=full1",
+      "neighbors": [
+        {
+          "id": 44,
+          "dist": 1.479,
+          "stair": false
+        },
+        {
+          "id": 93,
+          "dist": 2.155,
+          "stair": false
+        },
+        {
+          "id": 124,
+          "dist": 2.387,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 2.42,
+          "stair": false
+        },
+        {
+          "id": 108,
+          "dist": 3.932,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 43.8,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 62,
+      "vid": "04e0d7506a0849009fabf4c10fa74a40",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.314,
+        0.438,
+        2.511
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_062.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_062.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_062.png?v=full1",
+      "neighbors": [
+        {
+          "id": 33,
+          "dist": 0.87,
+          "stair": false
+        },
+        {
+          "id": 70,
+          "dist": 1.177,
+          "stair": true
+        }
+      ],
+      "init_yaw_deg": 2.4,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 63,
+      "vid": "ae407deab28949e8b8daede6749be158",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -4.742,
+        -1.109,
+        1.527
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_063.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_063.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_063.png?v=full1",
+      "neighbors": [
+        {
+          "id": 130,
+          "dist": 1.323,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 98.9,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 64,
+      "vid": "6ab39d830183407cb7ec17206889000d",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -0.636,
+        1.938,
+        1.306
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_064.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_064.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_064.png?v=full1",
+      "neighbors": [
+        {
+          "id": 42,
+          "dist": 1.651,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 1.779,
+          "stair": false
+        },
+        {
+          "id": 58,
+          "dist": 2.475,
+          "stair": false
+        },
+        {
+          "id": 40,
+          "dist": 2.848,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 25.6,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 65,
+      "vid": "68f75a181e364970b3f1cf783c0380fa",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -3.187,
+        4.687,
+        14.262
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_065.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_065.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_065.png?v=full1",
+      "neighbors": [
+        {
+          "id": 13,
+          "dist": 0.476,
+          "stair": false
+        },
+        {
+          "id": 29,
+          "dist": 1.458,
+          "stair": false
+        },
+        {
+          "id": 8,
+          "dist": 2.873,
+          "stair": false
+        },
+        {
+          "id": 55,
+          "dist": 3.357,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 92.6,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 66,
+      "vid": "50476a17346a4879906f81b47b9418de",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.374,
+        2.872,
+        1.278
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_066.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_066.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_066.png?v=full1",
+      "neighbors": [
+        {
+          "id": 26,
+          "dist": 1.133,
+          "stair": true
+        },
+        {
+          "id": 9,
+          "dist": 1.172,
+          "stair": true
+        }
+      ],
+      "init_yaw_deg": 179.4,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 67,
+      "vid": "b72841257cae4f829f8a68c30175ff07",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -2.795,
+        1.362,
+        11.293
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_067.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_067.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_067.png?v=full1",
+      "neighbors": [
+        {
+          "id": 71,
+          "dist": 2.014,
+          "stair": false
+        },
+        {
+          "id": 23,
+          "dist": 2.61,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 2.814,
+          "stair": false
+        },
+        {
+          "id": 76,
+          "dist": 2.863,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 3.18,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -174.9,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 68,
+      "vid": "30cf3312b4f647b8bf50970f2b894aac",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -4.651,
+        -1.114,
+        -2.891
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_068.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_068.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_068.png?v=full1",
+      "neighbors": [
+        {
+          "id": 87,
+          "dist": 1.669,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 95.8,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 69,
+      "vid": "707a59ada1bc4b4f90638ddfa809ebd5",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.441,
+        1.346,
+        7.552
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_069.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_069.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_069.png?v=full1",
+      "neighbors": [
+        {
+          "id": 16,
+          "dist": 1.621,
+          "stair": false
+        },
+        {
+          "id": 77,
+          "dist": 1.697,
+          "stair": false
+        },
+        {
+          "id": 123,
+          "dist": 1.864,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 2.937,
+          "stair": false
+        },
+        {
+          "id": 19,
+          "dist": 3.155,
+          "stair": false
+        },
+        {
+          "id": 23,
+          "dist": 4.611,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -59.0,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 70,
+      "vid": "3264da900f47425c8c062f909db9abe0",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.39,
+        -0.337,
+        1.629
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_070.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_070.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_070.png?v=full1",
+      "neighbors": [
+        {
+          "id": 62,
+          "dist": 1.177,
+          "stair": true
+        },
+        {
+          "id": 2,
+          "dist": 1.685,
+          "stair": true
+        }
+      ],
+      "init_yaw_deg": 178.8,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 71,
+      "vid": "c687ee4d80bc453d905d501b347675b8",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -2.468,
+        1.361,
+        13.28
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_071.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_071.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_071.png?v=full1",
+      "neighbors": [
+        {
+          "id": 17,
+          "dist": 1.296,
+          "stair": false
+        },
+        {
+          "id": 88,
+          "dist": 1.399,
+          "stair": false
+        },
+        {
+          "id": 67,
+          "dist": 2.014,
+          "stair": false
+        },
+        {
+          "id": 76,
+          "dist": 2.404,
+          "stair": false
+        },
+        {
+          "id": 21,
+          "dist": 2.891,
+          "stair": false
+        },
+        {
+          "id": 24,
+          "dist": 3.699,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 109.1,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 72,
+      "vid": "4b77e304d83943999198c3cd4457512c",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.014,
+        -1.666,
+        14.501
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_072.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_072.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_072.png?v=full1",
+      "neighbors": [
+        {
+          "id": 129,
+          "dist": 1.485,
+          "stair": false
+        },
+        {
+          "id": 48,
+          "dist": 1.566,
+          "stair": false
+        },
+        {
+          "id": 31,
+          "dist": 1.714,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 6.0,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 73,
+      "vid": "60668601cee245e5bb27a12d0b022918",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.662,
+        -1.662,
+        15.265
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_073.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_073.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_073.png?v=full1",
+      "neighbors": [
+        {
+          "id": 104,
+          "dist": 1.538,
+          "stair": false
+        },
+        {
+          "id": 37,
+          "dist": 2.078,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -64.4,
+      "zone": "1F Living & Lounge"
+    },
+    {
+      "id": 74,
+      "vid": "fc4462fb87874bc8b6d77e45806168df",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -3.259,
+        1.362,
+        6.687
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_074.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_074.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_074.png?v=full1",
+      "neighbors": [
+        {
+          "id": 19,
+          "dist": 1.706,
+          "stair": false
+        },
+        {
+          "id": 23,
+          "dist": 2.019,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 3.228,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 6.6,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 75,
+      "vid": "b0299947a912497ba3e1c8f80181f408",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.491,
+        -1.111,
+        -2.896
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_075.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_075.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_075.png?v=full1",
+      "neighbors": [
+        {
+          "id": 28,
+          "dist": 1.686,
+          "stair": false
+        },
+        {
+          "id": 87,
+          "dist": 2.505,
+          "stair": false
+        },
+        {
+          "id": 118,
+          "dist": 3.041,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -93.8,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 76,
+      "vid": "649a58719cd7455ebe18675c9719dfa7",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -0.196,
+        1.356,
+        12.493
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_076.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_076.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_076.png?v=full1",
+      "neighbors": [
+        {
+          "id": 122,
+          "dist": 1.823,
+          "stair": false
+        },
+        {
+          "id": 24,
+          "dist": 1.946,
+          "stair": false
+        },
+        {
+          "id": 71,
+          "dist": 2.404,
+          "stair": false
+        },
+        {
+          "id": 67,
+          "dist": 2.863,
+          "stair": false
+        },
+        {
+          "id": 123,
+          "dist": 3.343,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 3.419,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -70.9,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 77,
+      "vid": "e3de486699144933aada2e59873d5984",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.05,
+        1.352,
+        7.014
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_077.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_077.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_077.png?v=full1",
+      "neighbors": [
+        {
+          "id": 69,
+          "dist": 1.697,
+          "stair": false
+        },
+        {
+          "id": 98,
+          "dist": 1.822,
+          "stair": false
+        },
+        {
+          "id": 102,
+          "dist": 2.193,
+          "stair": false
+        },
+        {
+          "id": 123,
+          "dist": 3.153,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 4.608,
+          "stair": false
+        },
+        {
+          "id": 19,
+          "dist": 4.628,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 2.0,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 78,
+      "vid": "cd4f7bb78a8b469bac6deaea84e6f68c",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.298,
+        1.959,
+        -2.878
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_078.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_078.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_078.png?v=full1",
+      "neighbors": [
+        {
+          "id": 109,
+          "dist": 1.981,
+          "stair": false
+        },
+        {
+          "id": 40,
+          "dist": 2.212,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 3.1,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 79,
+      "vid": "c5f2bf41ad33497a925bead423cbfb19",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.348,
+        4.65,
+        9.291
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_079.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_079.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_079.png?v=full1",
+      "neighbors": [
+        {
+          "id": 34,
+          "dist": 2.043,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 2.183,
+          "stair": false
+        },
+        {
+          "id": 80,
+          "dist": 3.627,
+          "stair": false
+        },
+        {
+          "id": 115,
+          "dist": 3.967,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -178.6,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 80,
+      "vid": "0f1ba9e425a0452eade2a180cfa41e32",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -2.274,
+        4.673,
+        9.102
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_080.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_080.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_080.png?v=full1",
+      "neighbors": [
+        {
+          "id": 55,
+          "dist": 1.918,
+          "stair": false
+        },
+        {
+          "id": 41,
+          "dist": 2.355,
+          "stair": false
+        },
+        {
+          "id": 115,
+          "dist": 3.528,
+          "stair": false
+        },
+        {
+          "id": 79,
+          "dist": 3.627,
+          "stair": false
+        },
+        {
+          "id": 50,
+          "dist": 4.648,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 178.5,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 81,
+      "vid": "99fa48d974fa43988f369b0e5766b36e",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.396,
+        -1.66,
+        5.868
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_081.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_081.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_081.png?v=full1",
+      "neighbors": [
+        {
+          "id": 22,
+          "dist": 1.655,
+          "stair": false
+        },
+        {
+          "id": 56,
+          "dist": 1.713,
+          "stair": false
+        },
+        {
+          "id": 124,
+          "dist": 2.496,
+          "stair": false
+        },
+        {
+          "id": 3,
+          "dist": 2.625,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 87.4,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 82,
+      "vid": "c3b46ef0552142a6b62a45cd30f26de8",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -1.375,
+        -1.116,
+        0.086
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_082.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_082.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_082.png?v=full1",
+      "neighbors": [
+        {
+          "id": 118,
+          "dist": 0.575,
+          "stair": false
+        },
+        {
+          "id": 97,
+          "dist": 1.336,
+          "stair": false
+        },
+        {
+          "id": 130,
+          "dist": 2.403,
+          "stair": false
+        },
+        {
+          "id": 57,
+          "dist": 2.659,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 121.2,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 83,
+      "vid": "a872e012dec3414a8624f6ebda4b752c",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.53,
+        1.335,
+        7.848
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_083.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_083.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_083.png?v=full1",
+      "neighbors": [
+        {
+          "id": 7,
+          "dist": 0.794,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 1.298,
+          "stair": false
+        },
+        {
+          "id": 114,
+          "dist": 1.308,
+          "stair": false
+        },
+        {
+          "id": 99,
+          "dist": 2.651,
+          "stair": false
+        },
+        {
+          "id": 89,
+          "dist": 3.856,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 3.858,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -124.3,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 84,
+      "vid": "80f652ffcdfa47ada388a00233624799",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.9,
+        1.325,
+        13.433
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_084.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_084.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_084.png?v=full1",
+      "neighbors": [
+        {
+          "id": 88,
+          "dist": 1.083,
+          "stair": false
+        },
+        {
+          "id": 5,
+          "dist": 1.464,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 1.755,
+          "stair": false
+        },
+        {
+          "id": 91,
+          "dist": 2.316,
+          "stair": false
+        },
+        {
+          "id": 111,
+          "dist": 2.422,
+          "stair": false
+        },
+        {
+          "id": 51,
+          "dist": 2.444,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 2.657,
+          "stair": false
+        },
+        {
+          "id": 89,
+          "dist": 3.45,
+          "stair": false
+        },
+        {
+          "id": 25,
+          "dist": 4.599,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -131.0,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 85,
+      "vid": "7d01dee740ef4288b111dc65f449ca22",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -3.924,
+        1.328,
+        8.996
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_085.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_085.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_085.png?v=full1",
+      "neighbors": [
+        {
+          "id": 23,
+          "dist": 0.948,
+          "stair": false
+        },
+        {
+          "id": 83,
+          "dist": 1.298,
+          "stair": false
+        },
+        {
+          "id": 7,
+          "dist": 1.944,
+          "stair": false
+        },
+        {
+          "id": 114,
+          "dist": 2.297,
+          "stair": false
+        },
+        {
+          "id": 39,
+          "dist": 2.406,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 2.791,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 2.849,
+          "stair": false
+        },
+        {
+          "id": 89,
+          "dist": 3.601,
+          "stair": false
+        },
+        {
+          "id": 88,
+          "dist": 4.603,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -13.9,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 86,
+      "vid": "15791b161c944d269ae3727bf19fc1a6",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.528,
+        -1.656,
+        3.818
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_086.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_086.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_086.png?v=full1",
+      "neighbors": [
+        {
+          "id": 43,
+          "dist": 1.721,
+          "stair": false
+        },
+        {
+          "id": 22,
+          "dist": 1.817,
+          "stair": false
+        },
+        {
+          "id": 3,
+          "dist": 2.295,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 19.2,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 87,
+      "vid": "126fdbcf213d4d5d95674ccba62fc72b",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.991,
+        -1.114,
+        -3.06
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_087.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_087.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_087.png?v=full1",
+      "neighbors": [
+        {
+          "id": 68,
+          "dist": 1.669,
+          "stair": false
+        },
+        {
+          "id": 75,
+          "dist": 2.505,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 86.2,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 88,
+      "vid": "59d2f40b1fbf4784b2b661f05a439fad",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -3.83,
+        1.324,
+        13.598
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_088.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_088.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_088.png?v=full1",
+      "neighbors": [
+        {
+          "id": 84,
+          "dist": 1.083,
+          "stair": false
+        },
+        {
+          "id": 17,
+          "dist": 1.211,
+          "stair": false
+        },
+        {
+          "id": 71,
+          "dist": 1.399,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 2.042,
+          "stair": false
+        },
+        {
+          "id": 91,
+          "dist": 2.202,
+          "stair": false
+        },
+        {
+          "id": 51,
+          "dist": 3.378,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 3.619,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 4.603,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -16.7,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 89,
+      "vid": "c1b7a383f8474e7d951ebea82bb82818",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -7.069,
+        1.329,
+        10.75
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_089.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_089.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_089.png?v=full1",
+      "neighbors": [
+        {
+          "id": 1,
+          "dist": 0.954,
+          "stair": false
+        },
+        {
+          "id": 25,
+          "dist": 1.345,
+          "stair": false
+        },
+        {
+          "id": 39,
+          "dist": 2.374,
+          "stair": false
+        },
+        {
+          "id": 84,
+          "dist": 3.45,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 3.601,
+          "stair": false
+        },
+        {
+          "id": 83,
+          "dist": 3.856,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 33.0,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 90,
+      "vid": "40eda297975f4648bbc301ff98940fcf",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        2.911,
+        1.335,
+        13.1
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_090.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_090.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_090.png?v=full1",
+      "neighbors": [
+        {
+          "id": 11,
+          "dist": 1.99,
+          "stair": false
+        },
+        {
+          "id": 49,
+          "dist": 2.596,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -1.7,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 91,
+      "vid": "d8ce438c0ca246748186b48d3ac3eb50",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.463,
+        1.334,
+        15.707
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_091.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_091.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_091.png?v=full1",
+      "neighbors": [
+        {
+          "id": 88,
+          "dist": 2.202,
+          "stair": false
+        },
+        {
+          "id": 84,
+          "dist": 2.316,
+          "stair": false
+        },
+        {
+          "id": 51,
+          "dist": 2.846,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 4.701,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -113.7,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 92,
+      "vid": "1144d00a8ebd417f8a0de419ea12c1e5",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.454,
+        4.646,
+        13.965
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_092.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_092.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_092.png?v=full1",
+      "neighbors": [
+        {
+          "id": 30,
+          "dist": 1.155,
+          "stair": false
+        },
+        {
+          "id": 95,
+          "dist": 1.585,
+          "stair": false
+        },
+        {
+          "id": 8,
+          "dist": 1.779,
+          "stair": false
+        },
+        {
+          "id": 34,
+          "dist": 2.653,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 176.5,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 93,
+      "vid": "980150b99a2946a0894c33df8fb616d2",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -4.507,
+        -1.669,
+        9.43
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_093.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_093.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_093.png?v=full1",
+      "neighbors": [
+        {
+          "id": 119,
+          "dist": 0.926,
+          "stair": false
+        },
+        {
+          "id": 61,
+          "dist": 2.155,
+          "stair": false
+        },
+        {
+          "id": 44,
+          "dist": 3.515,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 106.0,
+      "zone": "1F Entry Hallway"
+    },
+    {
+      "id": 94,
+      "vid": "de87c39b7dd046bda1f0819c53670338",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -5.53,
+        -1.661,
+        13.875
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_094.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_094.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_094.png?v=full1",
+      "neighbors": [
+        {
+          "id": 127,
+          "dist": 2.149,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 122.1,
+      "zone": "1F Living & Lounge"
+    },
+    {
+      "id": 95,
+      "vid": "e611700e04a24c3dabb73b0b000e5589",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        0.394,
+        4.677,
+        15.143
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_095.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_095.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_095.png?v=full1",
+      "neighbors": [
+        {
+          "id": 30,
+          "dist": 1.024,
+          "stair": false
+        },
+        {
+          "id": 92,
+          "dist": 1.585,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 138.0,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 96,
+      "vid": "3aba2bf1310e4a10918e4a5bc51d1979",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.596,
+        1.334,
+        11.705
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_096.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_096.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_096.png?v=full1",
+      "neighbors": [
+        {
+          "id": 84,
+          "dist": 1.755,
+          "stair": false
+        },
+        {
+          "id": 88,
+          "dist": 2.042,
+          "stair": false
+        },
+        {
+          "id": 1,
+          "dist": 2.309,
+          "stair": false
+        },
+        {
+          "id": 5,
+          "dist": 2.491,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 2.791,
+          "stair": false
+        },
+        {
+          "id": 111,
+          "dist": 2.8,
+          "stair": false
+        },
+        {
+          "id": 39,
+          "dist": 3.611,
+          "stair": false
+        },
+        {
+          "id": 83,
+          "dist": 3.858,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -45.2,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 97,
+      "vid": "d83a8f5db61b4b78afc1c1d855b4c8b9",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -2.662,
+        -1.112,
+        -0.271
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_097.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_097.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_097.png?v=full1",
+      "neighbors": [
+        {
+          "id": 82,
+          "dist": 1.336,
+          "stair": false
+        },
+        {
+          "id": 130,
+          "dist": 1.772,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -25.9,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 98,
+      "vid": "6ecf3c792e5c48b4921e21fbb3aeff3c",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.157,
+        1.351,
+        5.195
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_098.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_098.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_098.png?v=full1",
+      "neighbors": [
+        {
+          "id": 12,
+          "dist": 1.151,
+          "stair": false
+        },
+        {
+          "id": 77,
+          "dist": 1.822,
+          "stair": false
+        },
+        {
+          "id": 121,
+          "dist": 2.099,
+          "stair": false
+        },
+        {
+          "id": 33,
+          "dist": 2.752,
+          "stair": false
+        },
+        {
+          "id": 123,
+          "dist": 4.711,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -138.3,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 99,
+      "vid": "3bbffb39570649958d7147a0099ccb48",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -6.719,
+        1.318,
+        6.353
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_099.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_099.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_099.png?v=full1",
+      "neighbors": [
+        {
+          "id": 35,
+          "dist": 1.274,
+          "stair": false
+        },
+        {
+          "id": 114,
+          "dist": 1.627,
+          "stair": false
+        },
+        {
+          "id": 39,
+          "dist": 2.202,
+          "stair": false
+        },
+        {
+          "id": 83,
+          "dist": 2.651,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 55.7,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 100,
+      "vid": "f0307e707d50446097021ce802f44a4e",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.123,
+        -1.119,
+        -0.016
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_100.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_100.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_100.png?v=full1",
+      "neighbors": [
+        {
+          "id": 118,
+          "dist": 0.936,
+          "stair": false
+        },
+        {
+          "id": 28,
+          "dist": 1.265,
+          "stair": false
+        },
+        {
+          "id": 2,
+          "dist": 1.308,
+          "stair": false
+        },
+        {
+          "id": 57,
+          "dist": 1.492,
+          "stair": false
+        },
+        {
+          "id": 43,
+          "dist": 2.317,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -1.0,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 101,
+      "vid": "8c973e0dd63e490db73c44ff6959854b",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.892,
+        -1.664,
+        13.577
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_101.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_101.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_101.png?v=full1",
+      "neighbors": [
+        {
+          "id": 27,
+          "dist": 0.888,
+          "stair": false
+        },
+        {
+          "id": 104,
+          "dist": 0.954,
+          "stair": false
+        },
+        {
+          "id": 108,
+          "dist": 1.087,
+          "stair": false
+        },
+        {
+          "id": 48,
+          "dist": 2.086,
+          "stair": false
+        },
+        {
+          "id": 107,
+          "dist": 2.183,
+          "stair": false
+        },
+        {
+          "id": 46,
+          "dist": 2.24,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -139.6,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 102,
+      "vid": "b0d9ca4f89d64be18df9a3b01cd82f4b",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.125,
+        1.345,
+        9.206
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_102.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_102.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_102.png?v=full1",
+      "neighbors": [
+        {
+          "id": 11,
+          "dist": 1.916,
+          "stair": false
+        },
+        {
+          "id": 77,
+          "dist": 2.193,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -178.0,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 103,
+      "vid": "4ac64d15d707442fb420caf68131d7d6",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.076,
+        1.295,
+        -2.857
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_103.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_103.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_103.png?v=full1",
+      "neighbors": [
+        {
+          "id": 14,
+          "dist": 2.004,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 2.1,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 104,
+      "vid": "91b54e8895bf4d63922b5ef7ea839d4c",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -1.402,
+        -1.662,
+        14.383
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_104.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_104.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_104.png?v=full1",
+      "neighbors": [
+        {
+          "id": 101,
+          "dist": 0.954,
+          "stair": false
+        },
+        {
+          "id": 73,
+          "dist": 1.538,
+          "stair": false
+        },
+        {
+          "id": 108,
+          "dist": 1.931,
+          "stair": false
+        },
+        {
+          "id": 46,
+          "dist": 2.682,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -159.5,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 105,
+      "vid": "7b99fad7a2b243dea6b50dc65d03fbc7",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.77,
+        -1.125,
+        -3.718
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_105.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_105.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_105.png?v=full1",
+      "neighbors": [
+        {
+          "id": 54,
+          "dist": 1.009,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 1.3,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 106,
+      "vid": "ef277969af8e477495075389c3e06da6",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        0.383,
+        1.356,
+        16.32
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_106.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_106.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_106.png?v=full1",
+      "neighbors": [
+        {
+          "id": 24,
+          "dist": 2.582,
+          "stair": false
+        },
+        {
+          "id": 21,
+          "dist": 2.809,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 161.9,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 107,
+      "vid": "3107120d425e424dacedb73bf44e9094",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.44,
+        -1.663,
+        11.847
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_107.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_107.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_107.png?v=full1",
+      "neighbors": [
+        {
+          "id": 108,
+          "dist": 1.577,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 1.744,
+          "stair": false
+        },
+        {
+          "id": 101,
+          "dist": 2.183,
+          "stair": false
+        },
+        {
+          "id": 46,
+          "dist": 2.783,
+          "stair": false
+        },
+        {
+          "id": 44,
+          "dist": 3.024,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -89.5,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 108,
+      "vid": "d2a0481db3044dfbac40244bdbf9f9e1",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.998,
+        -1.662,
+        12.495
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_108.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_108.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_108.png?v=full1",
+      "neighbors": [
+        {
+          "id": 101,
+          "dist": 1.087,
+          "stair": false
+        },
+        {
+          "id": 46,
+          "dist": 1.483,
+          "stair": false
+        },
+        {
+          "id": 107,
+          "dist": 1.577,
+          "stair": false
+        },
+        {
+          "id": 27,
+          "dist": 1.883,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 1.928,
+          "stair": false
+        },
+        {
+          "id": 104,
+          "dist": 1.931,
+          "stair": false
+        },
+        {
+          "id": 61,
+          "dist": 3.932,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -12.1,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 109,
+      "vid": "ddb93f6063d54365bc6e8c751fd2e698",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -0.683,
+        1.96,
+        -2.912
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_109.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_109.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_109.png?v=full1",
+      "neighbors": [
+        {
+          "id": 78,
+          "dist": 1.981,
+          "stair": false
+        },
+        {
+          "id": 45,
+          "dist": 2.268,
+          "stair": false
+        },
+        {
+          "id": 53,
+          "dist": 3.929,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -87.6,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 110,
+      "vid": "4cac488dae6a442289ce32fd0b6a42fe",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -2.526,
+        1.945,
+        -0.599
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_110.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_110.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_110.png?v=full1",
+      "neighbors": [
+        {
+          "id": 53,
+          "dist": 1.891,
+          "stair": false
+        },
+        {
+          "id": 36,
+          "dist": 1.902,
+          "stair": false
+        },
+        {
+          "id": 52,
+          "dist": 2.06,
+          "stair": false
+        },
+        {
+          "id": 45,
+          "dist": 2.259,
+          "stair": false
+        },
+        {
+          "id": 47,
+          "dist": 3.639,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -169.2,
+      "zone": "2F Dining & Kitchen"
+    },
+    {
+      "id": 111,
+      "vid": "3ffabcbad5894c6e8f03f54453a1e2e9",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -7.211,
+        1.33,
+        12.707
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_111.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_111.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_111.png?v=full1",
+      "neighbors": [
+        {
+          "id": 1,
+          "dist": 1.062,
+          "stair": false
+        },
+        {
+          "id": 5,
+          "dist": 1.133,
+          "stair": false
+        },
+        {
+          "id": 51,
+          "dist": 1.86,
+          "stair": false
+        },
+        {
+          "id": 84,
+          "dist": 2.422,
+          "stair": false
+        },
+        {
+          "id": 96,
+          "dist": 2.8,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 72.6,
+      "zone": "2F Glass Gallery"
+    },
+    {
+      "id": 112,
+      "vid": "0b22fa63d0f54a529c525afbf2e8bb25",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        3.532,
+        1.302,
+        0.924
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_112.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_112.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_112.png?v=full1",
+      "neighbors": [
+        {
+          "id": 18,
+          "dist": 1.153,
+          "stair": false
+        },
+        {
+          "id": 14,
+          "dist": 1.819,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -167.8,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 113,
+      "vid": "67d9b711455f43db8e5270016d4bd873",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -1.939,
+        4.775,
+        16.867
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_113.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_113.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_113.png?v=full1",
+      "neighbors": [
+        {
+          "id": 29,
+          "dist": 1.713,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -176.7,
+      "zone": "3F Master Loft"
+    },
+    {
+      "id": 114,
+      "vid": "c238ad68f9b443a5b3fc41a4a561363f",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -5.831,
+        1.319,
+        7.716
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_114.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_114.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_114.png?v=full1",
+      "neighbors": [
+        {
+          "id": 39,
+          "dist": 0.914,
+          "stair": false
+        },
+        {
+          "id": 35,
+          "dist": 1.258,
+          "stair": false
+        },
+        {
+          "id": 83,
+          "dist": 1.308,
+          "stair": false
+        },
+        {
+          "id": 99,
+          "dist": 1.627,
+          "stair": false
+        },
+        {
+          "id": 7,
+          "dist": 1.656,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 2.297,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 56.1,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 115,
+      "vid": "75bea3b92c924203951655b393e92979",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        -0.746,
+        4.675,
+        5.922
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_115.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_115.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_115.png?v=full1",
+      "neighbors": [
+        {
+          "id": 50,
+          "dist": 1.195,
+          "stair": false
+        },
+        {
+          "id": 41,
+          "dist": 1.684,
+          "stair": false
+        },
+        {
+          "id": 120,
+          "dist": 2.289,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 2.359,
+          "stair": false
+        },
+        {
+          "id": 80,
+          "dist": 3.528,
+          "stair": false
+        },
+        {
+          "id": 79,
+          "dist": 3.967,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 59.8,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 116,
+      "vid": "a991b11e3a524fab95a7a98c3ac18ee4",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -6.734,
+        -1.656,
+        11.945
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_116.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_116.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_116.png?v=full1",
+      "neighbors": [
+        {
+          "id": 127,
+          "dist": 3.126,
+          "stair": false
+        },
+        {
+          "id": 46,
+          "dist": 4.392,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 75.4,
+      "zone": "1F Entry Hallway"
+    },
+    {
+      "id": 117,
+      "vid": "64565f72062245da87430cc31dd383d9",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -4.371,
+        1.384,
+        3.297
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_117.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_117.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_117.png?v=full1",
+      "neighbors": [
+        {
+          "id": 47,
+          "dist": 0.939,
+          "stair": false
+        },
+        {
+          "id": 0,
+          "dist": 1.113,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -10.7,
+      "zone": "2F Main Living Room"
+    },
+    {
+      "id": 118,
+      "vid": "8c6c60e241e34c0685171c4f55322940",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.802,
+        -1.11,
+        0.129
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_118.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_118.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_118.png?v=full1",
+      "neighbors": [
+        {
+          "id": 82,
+          "dist": 0.575,
+          "stair": false
+        },
+        {
+          "id": 100,
+          "dist": 0.936,
+          "stair": false
+        },
+        {
+          "id": 28,
+          "dist": 1.473,
+          "stair": false
+        },
+        {
+          "id": 57,
+          "dist": 2.216,
+          "stair": false
+        },
+        {
+          "id": 43,
+          "dist": 2.345,
+          "stair": false
+        },
+        {
+          "id": 75,
+          "dist": 3.041,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 22.1,
+      "zone": "1F Garden & Terrace"
+    },
+    {
+      "id": 119,
+      "vid": "2754c89e3b2645d598ace5d7878f5d13",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -5.354,
+        -1.665,
+        9.805
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_119.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_119.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_119.png?v=full1",
+      "neighbors": [
+        {
+          "id": 93,
+          "dist": 0.926,
+          "stair": false
+        },
+        {
+          "id": 38,
+          "dist": 1.753,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -79.2,
+      "zone": "1F Entry Hallway"
+    },
+    {
+      "id": 120,
+      "vid": "425e120b2d7742b1a8f0902355908761",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.413,
+        4.674,
+        5.161
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_120.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_120.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_120.png?v=full1",
+      "neighbors": [
+        {
+          "id": 32,
+          "dist": 1.31,
+          "stair": false
+        },
+        {
+          "id": 6,
+          "dist": 1.952,
+          "stair": false
+        },
+        {
+          "id": 115,
+          "dist": 2.289,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -70.6,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 121,
+      "vid": "e8e2d73795e54b6db89cd32745e79fb9",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.451,
+        1.369,
+        3.972
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_121.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_121.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_121.png?v=full1",
+      "neighbors": [
+        {
+          "id": 33,
+          "dist": 0.895,
+          "stair": false
+        },
+        {
+          "id": 58,
+          "dist": 1.156,
+          "stair": false
+        },
+        {
+          "id": 12,
+          "dist": 1.79,
+          "stair": false
+        },
+        {
+          "id": 98,
+          "dist": 2.099,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 54.4,
+      "zone": "2F Mid Stairwell"
+    },
+    {
+      "id": 122,
+      "vid": "8072791758d146aba5ff98920a81fa0c",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        1.182,
+        1.344,
+        11.299
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_122.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_122.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_122.png?v=full1",
+      "neighbors": [
+        {
+          "id": 76,
+          "dist": 1.823,
+          "stair": false
+        },
+        {
+          "id": 123,
+          "dist": 1.973,
+          "stair": false
+        },
+        {
+          "id": 24,
+          "dist": 2.566,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 3.176,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 0.0,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 123,
+      "vid": "24df7bedfc814d7e9bd610171c862f7a",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        0.924,
+        1.35,
+        9.343
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_123.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_123.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_123.png?v=full1",
+      "neighbors": [
+        {
+          "id": 69,
+          "dist": 1.864,
+          "stair": false
+        },
+        {
+          "id": 122,
+          "dist": 1.973,
+          "stair": false
+        },
+        {
+          "id": 128,
+          "dist": 2.019,
+          "stair": false
+        },
+        {
+          "id": 77,
+          "dist": 3.153,
+          "stair": false
+        },
+        {
+          "id": 76,
+          "dist": 3.343,
+          "stair": false
+        },
+        {
+          "id": 19,
+          "dist": 3.722,
+          "stair": false
+        },
+        {
+          "id": 98,
+          "dist": 4.711,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 137.6,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 124,
+      "vid": "de68d1221d1749b392aff06c48512cf0",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -0.48,
+        -1.659,
+        7.467
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_124.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_124.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_124.png?v=full1",
+      "neighbors": [
+        {
+          "id": 3,
+          "dist": 1.641,
+          "stair": false
+        },
+        {
+          "id": 125,
+          "dist": 1.728,
+          "stair": false
+        },
+        {
+          "id": 44,
+          "dist": 1.798,
+          "stair": false
+        },
+        {
+          "id": 22,
+          "dist": 1.868,
+          "stair": false
+        },
+        {
+          "id": 61,
+          "dist": 2.387,
+          "stair": false
+        },
+        {
+          "id": 81,
+          "dist": 2.496,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -129.8,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 125,
+      "vid": "e345211511824219a62f1b8d639c477e",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        0.371,
+        -1.657,
+        8.971
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_125.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_125.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_125.png?v=full1",
+      "neighbors": [
+        {
+          "id": 44,
+          "dist": 1.388,
+          "stair": false
+        },
+        {
+          "id": 124,
+          "dist": 1.728,
+          "stair": false
+        },
+        {
+          "id": 20,
+          "dist": 1.969,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -35.1,
+      "zone": "1F Guest Suite"
+    },
+    {
+      "id": 126,
+      "vid": "5f93b8e5cfe24367a5a1a999d215a78b",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "pos": [
+        1.387,
+        4.306,
+        3.097
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_126.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_126.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_126.png?v=full1",
+      "neighbors": [
+        {
+          "id": 59,
+          "dist": 0.33,
+          "stair": false
+        },
+        {
+          "id": 32,
+          "dist": 0.843,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 4.2,
+      "zone": "3F Upper Corridor"
+    },
+    {
+      "id": 127,
+      "vid": "297c3ab529204fafb3ddf80e6efeec7f",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -3.709,
+        -1.668,
+        12.734
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_127.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_127.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_127.png?v=full1",
+      "neighbors": [
+        {
+          "id": 46,
+          "dist": 1.616,
+          "stair": false
+        },
+        {
+          "id": 94,
+          "dist": 2.149,
+          "stair": false
+        },
+        {
+          "id": 116,
+          "dist": 3.126,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -57.9,
+      "zone": "1F Living & Lounge"
+    },
+    {
+      "id": 128,
+      "vid": "b42bdeacac9d4e8d9ac4bd4500a82a51",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "pos": [
+        -1.076,
+        1.356,
+        9.065
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_128.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_128.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_128.png?v=full1",
+      "neighbors": [
+        {
+          "id": 23,
+          "dist": 1.986,
+          "stair": false
+        },
+        {
+          "id": 123,
+          "dist": 2.019,
+          "stair": false
+        },
+        {
+          "id": 19,
+          "dist": 2.542,
+          "stair": false
+        },
+        {
+          "id": 67,
+          "dist": 2.814,
+          "stair": false
+        },
+        {
+          "id": 85,
+          "dist": 2.849,
+          "stair": false
+        },
+        {
+          "id": 69,
+          "dist": 2.937,
+          "stair": false
+        },
+        {
+          "id": 16,
+          "dist": 2.996,
+          "stair": false
+        },
+        {
+          "id": 122,
+          "dist": 3.176,
+          "stair": false
+        },
+        {
+          "id": 74,
+          "dist": 3.228,
+          "stair": false
+        },
+        {
+          "id": 77,
+          "dist": 4.608,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -169.1,
+      "zone": "2F Study & Corridor"
+    },
+    {
+      "id": 129,
+      "vid": "d5839b78130944da925af878f4e64970",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        1.253,
+        -1.672,
+        13.035
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_129.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_129.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_129.png?v=full1",
+      "neighbors": [
+        {
+          "id": 72,
+          "dist": 1.485,
+          "stair": false
+        },
+        {
+          "id": 48,
+          "dist": 2.872,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": -29.6,
+      "zone": "1F Lower Stairs"
+    },
+    {
+      "id": 130,
+      "vid": "ad2772104c144a579f0a43503cb4c86b",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "pos": [
+        -3.435,
+        -1.115,
+        1.323
+      ],
+      "pano_url": "/assets/buildings/mp3d_residence_full/streetview/pano_130.webp?v=full1",
+      "preview_url": "/assets/buildings/mp3d_residence_full/preview/pano_130.webp?v=full1",
+      "depth_url": "/assets/buildings/mp3d_residence_full/depth/depth_130.png?v=full1",
+      "neighbors": [
+        {
+          "id": 63,
+          "dist": 1.323,
+          "stair": false
+        },
+        {
+          "id": 97,
+          "dist": 1.772,
+          "stair": false
+        },
+        {
+          "id": 82,
+          "dist": 2.403,
+          "stair": false
+        }
+      ],
+      "init_yaw_deg": 121.0,
+      "zone": "1F Garden & Terrace"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "f1_z1",
+      "name": "1F Entry Hallway",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 119,
+      "pos": [
+        -5.354,
+        -1.665,
+        9.805
+      ],
+      "count": 5
+    },
+    {
+      "id": "f1_z2",
+      "name": "1F Living & Lounge",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 37,
+      "pos": [
+        -4.536,
+        -1.661,
+        16.164
+      ],
+      "count": 5
+    },
+    {
+      "id": "f1_z3",
+      "name": "1F Guest Suite",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 124,
+      "pos": [
+        -0.48,
+        -1.659,
+        7.467
+      ],
+      "count": 9
+    },
+    {
+      "id": "f1_z4",
+      "name": "1F Garden & Terrace",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 118,
+      "pos": [
+        -0.802,
+        -1.11,
+        0.129
+      ],
+      "count": 16
+    },
+    {
+      "id": "f1_z5",
+      "name": "1F Lower Stairs",
+      "floor": 0,
+      "floor_label": "Floor 1",
+      "station_id": 101,
+      "pos": [
+        -0.892,
+        -1.664,
+        13.577
+      ],
+      "count": 11
+    },
+    {
+      "id": "f2_z1",
+      "name": "2F Glass Gallery",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 84,
+      "pos": [
+        -4.9,
+        1.325,
+        13.433
+      ],
+      "count": 13
+    },
+    {
+      "id": "f2_z2",
+      "name": "2F Main Living Room",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 7,
+      "pos": [
+        -4.299,
+        1.359,
+        7.089
+      ],
+      "count": 15
+    },
+    {
+      "id": "f2_z3",
+      "name": "2F Dining & Kitchen",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 36,
+      "pos": [
+        -0.628,
+        1.944,
+        -0.473
+      ],
+      "count": 12
+    },
+    {
+      "id": "f2_z4",
+      "name": "2F Study & Corridor",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 122,
+      "pos": [
+        1.182,
+        1.344,
+        11.299
+      ],
+      "count": 10
+    },
+    {
+      "id": "f2_z5",
+      "name": "2F Mid Stairwell",
+      "floor": 1,
+      "floor_label": "Floor 2",
+      "station_id": 121,
+      "pos": [
+        1.451,
+        1.369,
+        3.972
+      ],
+      "count": 13
+    },
+    {
+      "id": "f3_z1",
+      "name": "3F Master Loft",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "station_id": 8,
+      "pos": [
+        -0.317,
+        4.664,
+        14.13
+      ],
+      "count": 10
+    },
+    {
+      "id": "f3_z2",
+      "name": "3F Upper Corridor",
+      "floor": 2,
+      "floor_label": "Floor 3",
+      "station_id": 50,
+      "pos": [
+        -0.701,
+        4.659,
+        4.728
+      ],
+      "count": 12
+    }
+  ]
+}

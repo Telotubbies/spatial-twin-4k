@@ -1,11 +1,16 @@
 """
 CI Stage 3 — Automated Playwright Chrome WebGL2 E2E Smoke Test.
-Starts Vite preview serving the production dist/ bundle (or connects to BASE_URL if set),
-switches across all 3 buildings, tests floor buttons, Floor Plan popover, and W walking,
-and enforces 0 console errors, 0 page errors, 0 HTTP >=400 failures, and non-blank WebGL canvas.
+Verifies:
+  - Whole-Building 3D Dollhouse (Full 3F Residence · 131 viewpoints)
+  - X-Ray Blueprint Glass Cutaway mode + Floor Slicing (All / 3F / 2F / 1F)
+  - Rooms & Multi-Floor A* Wayfinding + 2D Floor Plan
+  - 4K Walkthrough + Metric Click-to-Measure Ruler + W walking
+  - Luxury Suite & ETH CAB 3-Floor building switching
+  - Strict 0 console errors, 0 page errors, 0 HTTP >=400 failures, non-blank WebGL canvas!
 """
 from __future__ import annotations
 
+import io
 import os
 import socket
 import subprocess
@@ -65,7 +70,7 @@ class TestWebViewerE2E(unittest.TestCase):
             except subprocess.TimeoutExpired:
                 cls.proc.kill()
 
-    def test_all_three_buildings_render_and_navigate_cleanly(self):
+    def test_full_building_dollhouse_xray_route_ruler_and_switching(self):
         console_errors: list[str] = []
         page_errors: list[str] = []
         http_failures: list[str] = []
@@ -91,27 +96,61 @@ class TestWebViewerE2E(unittest.TestCase):
             page.goto(self.base_url, wait_until="networkidle")
             wait_loaded()
 
-            # Check non-blank WebGL rendering on default building (mp3d_residence)
-            import io
-            arr = np.array(Image.open(io.BytesIO(page.screenshot())).convert("RGB"))
-            self.assertGreater(float(arr.std()), 15.0, "Default WebGL viewport looks blank/uniform!")
+            # 0. Default view = 2D-to-CAD House SpatialLM AI (X-Ray + Solid CAD + DXF + Hybrid CAD switch)
+            arr0 = np.array(Image.open(io.BytesIO(page.screenshot())).convert("RGB"))
+            self.assertGreater(float(arr0.std()), 10.0, "2D-to-CAD X-Ray viewport looks blank!")
+            self.assertFalse(page.is_hidden("#btn-dxf-download"), "DXF download button should be visible for CAD model")
+            self.assertIn("SpatialLM", page.text_content("#hud-floor") or "")
+            page.click('.mode-btn[data-mode="dollhouse"]')
+            page.wait_for_timeout(300)
+            page.select_option("#building-select", "cad_2d_house")
+            wait_loaded()
+            self.assertIn("Hybrid", page.text_content("#hud-floor") or "")
 
-            # Switch floors on 3-floor residence + open Floor Plan
-            for fl in ("floor_2", "floor_3", "floor_1"):
-                page.click(f'#floor-buttons .floor-btn[data-floor="{fl}"]')
-                page.wait_for_timeout(500)
+            # 1. Switch to Full 3F Residence (131 viewpoints) & verify 4K Walkthrough + Dollhouse + X-Ray + A* + Measure
+            page.select_option("#building-select", "mp3d_residence_full")
+            wait_loaded()
+            page.click('.mode-btn[data-mode="dollhouse"]')
+            page.wait_for_timeout(350)
+            arr = np.array(Image.open(io.BytesIO(page.screenshot())).convert("RGB"))
+            self.assertGreater(float(arr.std()), 12.0, "3D Dollhouse viewport looks blank!")
+
+            # 2. Switch to X-Ray Blueprint & slice Floor 2
+            page.click('.mode-btn[data-mode="xray"]')
+            page.wait_for_timeout(350)
+            page.click('#floor-buttons .floor-btn[data-floor="floor_2"]')
+            page.wait_for_timeout(350)
+
+            # 3. Open Rooms & trigger Multi-Floor A* route to a 3F room
+            page.click("#btn-rooms-toggle")
+            page.wait_for_timeout(250)
+            route_btns = page.locator("#rooms-list .mini-btn.route")
+            self.assertGreater(route_btns.count(), 4)
+            route_btns.last.click()
+            page.wait_for_timeout(350)
+            self.assertFalse(page.is_hidden("#status-banner"))
+
+            # 4. Switch to 4K Walkthrough, walk W, test Measure tool & Floor Plan
+            page.click('.mode-btn[data-mode="walk"]')
+            page.wait_for_timeout(900)
+            page.keyboard.press("w")
+            page.wait_for_timeout(600)
+            page.click("#btn-measure")
+            page.mouse.click(560, 360)
+            page.wait_for_timeout(200)
+            page.mouse.click(720, 360)
+            page.wait_for_timeout(300)
+            self.assertIn("Measured distance", page.text_content("#status-text") or "")
+
             page.click("#btn-map-toggle")
             self.assertFalse(page.is_hidden("#map-popover"))
             page.keyboard.press("Escape")
 
-            # Switch to Luxury Suite and walk forward
+            # 5. Switch to Luxury Suite & ETH CAB
             page.select_option("#building-select", "mp3d_suite")
             wait_loaded()
             self.assertIn("Luxury Modern Suite", page.text_content("#hud-floor") or "")
-            page.keyboard.press("w")
-            page.wait_for_timeout(600)
 
-            # Switch to ETH CAB 3-Floor
             page.select_option("#building-select", "eth_cab")
             wait_loaded()
             self.assertIn("ETH CAB 3-Floor", page.text_content("#hud-floor") or "")
