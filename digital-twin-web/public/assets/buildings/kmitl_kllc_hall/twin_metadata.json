@@ -1,0 +1,35 @@
+{
+  "building_id": "kmitl_kllc_hall",
+  "name": "KMITL KLLC Library Hall (Hybrid CAD)",
+  "cad_mode": true,
+  "cad_glb_url": "/assets/buildings/kmitl_kllc_hall/kmitl_kllc_hall_hybrid_cad.glb",
+  "dxf_url": "/assets/buildings/kmitl_kllc_hall/kmitl_kllc_hall_cad.dxf",
+  "cad_stats": {
+    "hybrid_triangles": 14705
+  },
+  "floors": [
+    {
+      "id": "floor_1",
+      "label": "Floor 1 (KMITL)",
+      "camera_y": 1.6,
+      "default_view": {
+        "position": [
+          0,
+          1.6,
+          0
+        ],
+        "station_id": 0
+      }
+    }
+  ],
+  "rooms": [],
+  "minimap": {
+    "x_min": -14.084,
+    "x_max": 8.827,
+    "z_min": -15.874,
+    "z_max": 9.787,
+    "images": {
+      "floor_1": "/assets/buildings/kmitl_kllc_hall/map_floor_1.png"
+    }
+  }
+}

@@ -17,7 +17,19 @@ Built-in scenes ready out of the box:
 
 ---
 
-## 2. 6-Method Free Open-Source 2D-to-CAD Benchmark (Colab Tesla T4)
+## 2. Multi-Building Stress Test (KMITL Campus + ETH Zurich CAB)
+
+Tested on **4 additional real buildings** from ordinary 2D video frames (zero LiDAR, zero poses) in a single batched Colab T4 session:
+- **KMITL KLLC Co-Learning Hall (สจล.)** — Hybrid Manhattan CAD recovers a crisp `22`-wall multi-zone 90° layout + interior modular sofas + `.dxf` (`SpatialLM1.1` misses huge >20 m open library halls outside its residential training distribution).
+- **KMITL KLLC 2-Story Reading Atrium (สจล.)** — Hybrid Manhattan CAD recovers a clean L-shaped `20`-wall layout + bookshelves + `.dxf`.
+- **KMITL Faculty of Engineering Exterior (คณะวิศวกรรมศาสตร์ สจล.)** — `VGGT-1B + TSDF` reconstructs the facade, courtyard, and faculty monument (`35,000` tris) from a 5.3 s exterior pass.
+- **ETH Zurich CAB Curved Stairwell** — `SpatialLM1.1` traces the curved concrete atrium wall into `39` clean CAD segments.
+
+![Multi-Building KMITL & ETH CAB 2D-to-CAD Benchmark](experiments/visual_reports/kmitl_multi_building_cad_showcase.png)
+
+---
+
+## 3. 6-Method Free Open-Source 2D-to-CAD Benchmark (Colab Tesla T4)
 
 Input: **24 ordinary 2D RGB camera photos** (`drjohnson_raw`, zero LiDAR, zero camera poses).
 

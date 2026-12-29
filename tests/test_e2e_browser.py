@@ -107,6 +107,16 @@ class TestWebViewerE2E(unittest.TestCase):
             wait_loaded()
             self.assertIn("Hybrid", page.text_content("#hud-floor") or "")
 
+            # 0b. Switch to KMITL KLLC Library Hall & KMITL Engineering Exterior
+            page.select_option("#building-select", "kmitl_kllc_hall")
+            wait_loaded()
+            self.assertIn("KMITL KLLC", page.text_content("#hud-floor") or "")
+            self.assertFalse(page.is_hidden("#btn-dxf-download"))
+
+            page.select_option("#building-select", "kmitl_eng_facade")
+            wait_loaded()
+            self.assertIn("KMITL Engineering", page.text_content("#hud-floor") or "")
+
             # 1. Switch to Full 3F Residence (131 viewpoints) & verify 4K Walkthrough + Dollhouse + X-Ray + A* + Measure
             page.select_option("#building-select", "mp3d_residence_full")
             wait_loaded()
